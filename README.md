@@ -4,7 +4,7 @@
 
 **An atlas of blueprints for theoretical propulsion engines, in a single HTML file.**
 
-Version: 9.1.0 · Last updated: 30 December 2026 · Status: stable (interface in Romanian)
+Version: 9.1.1 · Last updated: 30 December 2026 · Status: stable (interface in Romanian)
 
 ![RECUL](assets/shots/atlas.jpg)
 

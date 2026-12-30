@@ -4,7 +4,7 @@
 
 **Un atlas de plans de moteurs de propulsion théoriques, dans un seul fichier HTML.**
 
-Version : 9.1.0 · Dernière mise à jour : 30 décembre 2026 · État : stable (interface en roumain)
+Version : 9.1.1 · Dernière mise à jour : 30 décembre 2026 · État : stable (interface en roumain)
 
 ![RECUL](assets/shots/atlas.jpg)
 

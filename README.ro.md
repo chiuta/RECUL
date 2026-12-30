@@ -4,7 +4,7 @@
 
 **Atlas de blueprints pentru motoare teoretice, într-un singur fișier HTML.**
 
-Versiune: 9.1.0 · Ultima actualizare: 30 decembrie 2026 · Stare: stabil
+Versiune: 9.1.1 · Ultima actualizare: 30 decembrie 2026 · Stare: stabil
 
 ![RECUL](assets/shots/atlas.jpg)
 

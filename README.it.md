@@ -4,7 +4,7 @@
 
 **Un atlante di progetti di motori di propulsione teorici, in un unico file HTML.**
 
-Versione: 9.1.0 · Ultimo aggiornamento: 30 dicembre 2026 · Stato: stabile (interfaccia in romeno)
+Versione: 9.1.1 · Ultimo aggiornamento: 30 dicembre 2026 · Stato: stabile (interfaccia in romeno)
 
 ![RECUL](assets/shots/atlas.jpg)
 

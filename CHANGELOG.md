@@ -1,5 +1,9 @@
 # Istoric
 
+## 9.1.1 — 31 decembrie 2026
+
+- Afișare pe telefon, tabletă și desktop: arborele tehnologic trece pe telefon într-o așezare verticală (erele una sub alta, nodurile pe două coloane, legăturile redesenate), statistici compacte și vedere pe 72 % din înălțimea ecranului; butoanele plutitoare coboară în rândul de jos până la 1 100 px, ca să nu acopere conținutul pe tablete; toate panourile cu două coloane (fișă, Cer, Univers, Exoplanete) trec pe o coloană sub 900 px; lista de exoplanete și fluxul Fediverse nu mai depășesc lățimea ecranului; lățime maximă de 1 500 px pe monitoare mari.
+
 ## 9.1.0 — 30 decembrie 2026
 
 - **Exoplanete** — filă nouă cu toate cele 6 488 de lumi confirmate (NASA Exoplanet Archive, prin Open Exoplanet Catalogue, sincronizare 30 dec 2026) și 4 877 de stele-gazdă: parametri orbitali și fizici, flux stelar, zona locuibilă (Kopparapu), ESI, metodă și an, portret procedural și diagrama sistemului. Cele 46 de lumi potențial locuibile și cele mai apropiate 40 de sisteme sunt destinații în Călătorie, Cursă, Expansiune și Cer.

@@ -1,5 +1,5 @@
 // RECUL: păstrează aplicația pentru folosire fără rețea. Rețeaua întâi, copia locală când rețeaua lipsește.
-var C='recul-9.1.0',F=['./','index.html','app/','app/index.html','manifest.webmanifest','assets/icon.svg'];
+var C='recul-9.1.1',F=['./','index.html','app/','app/index.html','manifest.webmanifest','assets/icon.svg'];
 self.addEventListener('message',function(e){if(e.data&&(e.data==='SKIP_WAITING'||e.data.type==='SKIP_WAITING'))self.skipWaiting();});
 self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(F.map(function(u){return new Request(u,{cache:'reload'})}));}));});
 self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(k){return Promise.all(k.filter(function(n){return n.indexOf('recul-')===0&&n!==C;}).map(function(n){return caches.delete(n);}));}).then(function(){return self.clients.claim();}));});
