@@ -4,7 +4,7 @@
 
 **Ein Atlas von Bauplänen theoretischer Antriebe, in einer einzigen HTML-Datei.**
 
-Version: 9.0.0 · Letzte Aktualisierung: 30. Dezember 2026 · Status: stabil (Oberfläche auf Rumänisch)
+Version: 9.1.0 · Letzte Aktualisierung: 30. Dezember 2026 · Status: stabil (Oberfläche auf Rumänisch)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -19,6 +19,7 @@ RECUL versammelt **2 048 interaktive Steckbriefe** von Antrieben — realen, spe
 
 ## Inhalt
 
+- **Exoplaneten, Himmel, Erkundung, Fediverse** (9.1) — 6 488 Exoplaneten mit Habitabilität; 2D/3D-Himmelsnavigator im Celestia-Stil; prozedurale Oberflächenerkundung (Canyons, Atmosphäre, Höhlen, unterirdische Ozeane); Fediverse-Feed.
 - **Atlas** — 2 048 Baupläne: chemische und nukleare Raketen, elektrische Antriebe, Sonnen-/Laser-/Magnetsegel, Fusion, Antimaterie, Schwarze Löcher, Sternenmotoren, Kardaschow I–V; subatomare Physik (138 Isotope, 26 Fusionsreaktionen, 48 Teilchen); Theorien zusätzlicher Dimensionen; der Dimensionsrahmen des Romans *Ecoul Stringurilor*.
 - **Vergleich** — 17 Kennzahlen, Filter, Diagramm, Rangliste, konfigurierbare Tabelle, CSV-Export.
 - **Reise** — relativistische Reisen zu 4 100+ Zielen, von der Planck-Länge bis zum kosmischen Horizont.

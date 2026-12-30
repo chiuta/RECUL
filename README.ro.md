@@ -4,7 +4,7 @@
 
 **Atlas de blueprints pentru motoare teoretice, într-un singur fișier HTML.**
 
-Versiune: 9.0.0 · Ultima actualizare: 30 decembrie 2026 · Stare: stabil
+Versiune: 9.1.0 · Ultima actualizare: 30 decembrie 2026 · Stare: stabil
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -19,6 +19,7 @@ RECUL adună **2 048 de blueprint-uri interactive** pentru motoare de propulsie 
 
 ## Ce conține
 
+- **Exoplanete, Cer, Explorare, Fediverse** (9.1) — 6 488 de exoplanete cu locuibilitate; navigator 2D/3D al cerului în stil Celestia (HYG, constelații, Messier, planete, sisteme exoplanetare); explorare procedurală a suprafețelor (canioane, atmosferă, peșteri, oceane subterane, scanare de floră/faună); flux Fediverse și distribuire pe orice instanță Mastodon.
 - **Atlas** — 2 048 de blueprint-uri: rachete chimice și nucleare, propulsie electrică, vele solare/laser/magnetice, fuziune, antimaterie, găuri negre, motoare stelare, Kardashev I–V; fizica subatomică (vele radioizotopice pe 138 izotopi, 26 de reacții de fuziune, 12 nuclee fisile, 48 de particule); teoriile dimensiunilor suplimentare și testele lor; cadrul dimensional din romanul *Ecoul Stringurilor* (ES-0 … ∞D), fiecare treaptă cu patru justificări explicite.
 - **Comparație** — 19 metrici, filtre, grafic, clasament, tabel configurabil, export CSV, față în față.
 - **Călătorie** — zboruri relativiste cu orice motor spre 4 100+ destinații (Sistemul Solar, catalogul Celestia, Universul Observabil 1D/2D/3D, locuri exotice de la lungimea Planck la orizontul cosmic).

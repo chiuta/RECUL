@@ -3,3 +3,8 @@ Copyright 2026 Alexandru-Ionuț Chiuță (Alexio)
 
 Licensed under the Apache License, Version 2.0.
 Physics sources are cited inside each blueprint; the starting point is Shaun D. B. Fell, "The Gravitational Engine", arXiv:2612.13617 (2026).
+
+Date incluse în recul.html (versiunea 9.1):
+- HYG Database v4.1 (David Nash, astronexus.com) — CC BY-SA 4.0; stelele cu distanțe din fila „Cer”.
+- d3-celestial (Olaf Frohn) — BSD-3-Clause; liniile constelațiilor, obiectele Messier, eșantionarea Căii Lactee, elementele orbitale (după E. M. Standish, JPL).
+- Open Exoplanet Catalogue (Hanno Rein și colaboratorii) — MIT; sincronizare cu NASA Exoplanet Archive (NASA/IPAC/Caltech).

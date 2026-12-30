@@ -1,5 +1,13 @@
 # Istoric
 
+## 9.1.0 — 30 decembrie 2026
+
+- **Exoplanete** — filă nouă cu toate cele 6 488 de lumi confirmate (NASA Exoplanet Archive, prin Open Exoplanet Catalogue, sincronizare 30 dec 2026) și 4 877 de stele-gazdă: parametri orbitali și fizici, flux stelar, zona locuibilă (Kopparapu), ESI, metodă și an, portret procedural și diagrama sistemului. Cele 46 de lumi potențial locuibile și cele mai apropiate 40 de sisteme sunt destinații în Călătorie, Cursă, Expansiune și Cer.
+- **Cer** — navigator 2D (cerul de pe Pământ, planete la data aleasă) și 3D (zbor liber) în stil Celestia: 2 131 de stele cu distanțe (HYG v4.1), 150 de linii de constelații care se deformează când zbori, 110 obiecte Messier, Calea Lactee, galaxiile din catalog, Sistemul Solar din elemente orbitale Standish și sistemele exoplanetare cu orbite și zonă locuibilă când te apropii de o stea-gazdă. Căutare, „Du-te acolo”, timp accelerat, viteză până la mii de ani-lumină pe secundă.
+- **Explorare procedurală** (stil No Man's Sky / Subnautica) — orice planetă sau exoplanetă se poate explora la suprafață: relief cu canioane și cratere, oceane, atmosferă dedusă din masă și temperatură, zi/soare al stelei-gazdă, intrări în peșteri pe mai multe niveluri, oceane subterane cu scufundare și oxigen, floră, faună și cristale de scanat cu nume și descrieri generate; giganții gazoși se explorează în zbor prin nori. Totul e generat din numele corpului, fără nicio imagine.
+- **Fediverse** — filă cu postări publice #RECUL, propulsie, astronomie, autor și videoclipuri PeerTube (SepiaSearch / peertube.ro), de pe instanța aleasă, încărcate doar la cerere; distribuire pe orice instanță Mastodon cu #RECUL și numărul fișei; „Discuții pe Fediverse” pe fiecare fișă.
+- Grafica 2D/3D, planetele, stelele, galaxiile și terenurile sunt desenate procedural; fișierul rămâne unul singur (3,8 MB).
+
 ## 9.0.0 — 30 decembrie 2026
 
 Răspuns la recenzia onestă: mai puțin „prea mult, prea dens, prea puțin curatoriat”.

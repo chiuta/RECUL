@@ -4,7 +4,7 @@
 
 **An atlas of blueprints for theoretical propulsion engines, in a single HTML file.**
 
-Version: 9.0.0 · Last updated: 30 December 2026 · Status: stable (interface in Romanian)
+Version: 9.1.0 · Last updated: 30 December 2026 · Status: stable (interface in Romanian)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -19,6 +19,7 @@ RECUL gathers **2,048 interactive blueprints** of propulsion engines — real, s
 
 ## What is inside
 
+- **Exoplanets, Sky, Exploration, Fediverse** (9.1) — 6,488 exoplanets with habitability; Celestia-style 2D/3D sky navigator (HYG stars, constellations, Messier, planets, exoplanet systems); procedural surface exploration (canyons, atmosphere, caves, subterranean oceans, scanning flora/fauna); Fediverse feed and sharing to any Mastodon instance.
 - **Atlas** — 2,048 blueprints: chemical and nuclear rockets, electric propulsion, solar/laser/magnetic sails, fusion, antimatter, black holes, stellar engines, Kardashev I–V; subatomic physics (radioisotope sails on 138 isotopes, 26 fusion reactions, 12 fissile nuclei, 48 particles); extra-dimension theories and their tests; the dimensional framework of the novel *Ecoul Stringurilor* (ES-0 … ∞D) with four explicit justifications each.
 - **Compare** — 19 metrics, filters, chart, ranking, configurable table, CSV export, side-by-side.
 - **Journey** — relativistic trips with any engine to 4,100+ destinations (Solar System, Celestia catalogue, Observable Universe 1D/2D/3D, exotic places from the Planck length to the cosmic horizon).

@@ -4,7 +4,7 @@
 
 **Elméleti hajtóművek tervrajzainak atlasza, egyetlen HTML-fájlban.**
 
-Verzió: 9.0.0 · Utolsó frissítés: 2026. december 30. · Állapot: stabil (román nyelvű felület)
+Verzió: 9.1.0 · Utolsó frissítés: 2026. december 30. · Állapot: stabil (román nyelvű felület)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -19,6 +19,7 @@ A RECUL **2 048 interaktív adatlapot** gyűjt össze hajtóművekről — való
 
 ## Tartalom
 
+- **Exobolygók, Égbolt, Felfedezés, Fediverzum** (9.1) — 6 488 exobolygó lakhatósággal; Celestia-stílusú 2D/3D égboltnavigátor; procedurális felszínfelfedezés (kanyonok, légkör, barlangok, felszín alatti óceánok); Fediverzum-hírfolyam.
 - **Atlasz** — 2 048 tervrajz: kémiai és nukleáris rakéták, elektromos hajtás, nap-/lézer-/mágneses vitorlák, fúzió, antianyag, fekete lyukak, csillagmotorok, Kardasev I–V; szubatomi fizika (138 izotóp, 26 fúziós reakció, 48 részecske); extra dimenziók elméletei; az *Ecoul Stringurilor* regény dimenziókerete.
 - **Összehasonlítás** — 19 mutató, szűrők, grafikon, rangsor, testreszabható táblázat, CSV-export.
 - **Utazás** — relativisztikus utak 4 100+ célponthoz, a Planck-hossztól a kozmikus horizontig.

@@ -4,7 +4,7 @@
 
 **Un atlas de plans de moteurs de propulsion théoriques, dans un seul fichier HTML.**
 
-Version : 9.0.0 · Dernière mise à jour : 30 décembre 2026 · État : stable (interface en roumain)
+Version : 9.1.0 · Dernière mise à jour : 30 décembre 2026 · État : stable (interface en roumain)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -19,6 +19,7 @@ RECUL réunit **2 048 fiches interactives** de moteurs de propulsion — réels,
 
 ## Contenu
 
+- **Exoplanètes, Ciel, Exploration, Fediverse** (9.1) — 6 488 exoplanètes avec habitabilité ; navigateur 2D/3D du ciel façon Celestia ; exploration procédurale des surfaces (canyons, atmosphère, grottes, océans souterrains) ; flux Fediverse.
 - **Atlas** — 2 048 fiches : fusées chimiques et nucléaires, propulsion électrique, voiles solaires/laser/magnétiques, fusion, antimatière, trous noirs, moteurs stellaires, Kardashev I–V ; physique subatomique (138 isotopes, 26 réactions de fusion, 48 particules) ; théories des dimensions supplémentaires ; le cadre dimensionnel du roman *Ecoul Stringurilor*.
 - **Comparaison** — 19 métriques, filtres, graphique, classement, tableau configurable, export CSV.
 - **Voyage** — trajets relativistes vers 4 100+ destinations, de la longueur de Planck à l'horizon cosmique.
