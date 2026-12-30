@@ -4,7 +4,7 @@
 
 **Un atlante di progetti di motori di propulsione teorici, in un unico file HTML.**
 
-Versione: 8.0.1 · Ultimo aggiornamento: 30 dicembre 2026 · Stato: stabile (interfaccia in romeno)
+Versione: 8.0.2 · Ultimo aggiornamento: 30 dicembre 2026 · Stato: stabile (interfaccia in romeno)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -14,7 +14,7 @@ RECUL raccoglie **2 048 schede interattive** di motori di propulsione — reali,
 
 ## Provalo
 
-- Online: <https://recul.chiuta.ro/> (presentazione) · <https://recul.chiuta.ro/recul.html> (l'atlante)
+- Online: <https://recul.fediverse.ro/> (presentazione) · <https://recul.fediverse.ro/recul.html> (l'atlante)
 - Offline: scarica `recul.html` e aprilo in un browser recente. Tutto è in quell'unico file (2,4 MB).
 
 ## Contenuto

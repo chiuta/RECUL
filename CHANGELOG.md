@@ -1,5 +1,11 @@
 # Istoric
 
+## 8.0.2 — 30 decembrie 2026
+
+- Domeniul oficial: **recul.fediverse.ro** (CNAME, legături, verificare de versiune).
+- Metadate Open Graph și Twitter Card pe aplicație și pe pagina de prezentare; imagini de previzualizare 1200×630 și 1080×1080 (sub 300 KB, pentru WhatsApp), plus imagini tematice (arbore, expansiune, comparație, blueprint) și una verticală pentru status.
+- Buton „Distribuie pe WhatsApp” în aplicație; textul distribuit include numele și numărul blueprint-ului deschis.
+
 ## 8.0.1 — 30 decembrie 2026
 
 Audit adversarial complet (toate cele 2 048 de fișe la valori implicite și la extremele fiecărui parametru, toate filele, teme, mobil) și reparații:
@@ -13,7 +19,7 @@ Audit adversarial complet (toate cele 2 048 de fișe la valori implicite și la 
 - Tema luminoasă: contrast corect pentru etichete, titluri și hărți. Mobil: butoanele plutitoare nu mai acoperă textul; nicio filă nu forțează derulare orizontală.
 - Expansiune: lista de ținte fără „orizonturi” și fără duplicate bilingve; Grupul Local tratat ca legat gravitațional; nivel Kardashev din fracția colonizată.
 - CSV cu numere parsabile; Δv plafonat afișat ca „≥ 0,99 c”; avertisment la împingere negativă; „—” pentru Kardashev sub 1 MW; diacritice cu virgulă peste tot; titluri SVG în cadru; numerotare uniformă #0001.
-- Verificarea de versiune citește `version.json` de pe același domeniu, apoi `recul.chiuta.ro`.
+- Verificarea de versiune citește `version.json` de pe același domeniu, apoi `recul.fediverse.ro`.
 
 ## 8.0.0 — 30 decembrie 2026
 

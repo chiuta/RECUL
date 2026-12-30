@@ -4,7 +4,7 @@
 
 **Atlas de blueprints pentru motoare teoretice, într-un singur fișier HTML.**
 
-Versiune: 8.0.1 · Ultima actualizare: 30 decembrie 2026 · Stare: stabil
+Versiune: 8.0.2 · Ultima actualizare: 30 decembrie 2026 · Stare: stabil
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -14,7 +14,7 @@ RECUL adună **2 048 de blueprint-uri interactive** pentru motoare de propulsie 
 
 ## Încearcă
 
-- Online: <https://recul.chiuta.ro/> (prezentare) · <https://recul.chiuta.ro/recul.html> (atlasul)
+- Online: <https://recul.fediverse.ro/> (prezentare) · <https://recul.fediverse.ro/recul.html> (atlasul)
 - Offline: descarcă `recul.html` și deschide-l într-un browser recent. Totul e în acest unic fișier (2,4 MB).
 
 ## Ce conține

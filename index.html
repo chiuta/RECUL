@@ -3,15 +3,34 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="application-version" content="8.0.1">
+<meta name="application-version" content="8.0.2">
 <title>RECUL · Atlas de blueprints pentru motoare teoretice</title>
 <meta name="description" content="RECUL: 2 048 de blueprint-uri interactive pentru motoare de propulsie — de la eolipila lui Heron la motorul gravitațional al lui Fell, găuri de vierme și bule warp — cu simulator de călătorie relativistă, arbore tehnologic, colonizarea Galaxiei și a Universului. Un singur fișier HTML, offline, fără conturi, fără reclame.">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="https://recul.fediverse.ro/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RECUL">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://recul.fediverse.ro/">
 <meta property="og:title" content="RECUL · Atlas de blueprints pentru motoare teoretice">
-<meta property="og:description" content="2 048 de blueprint-uri interactive, un singur fișier HTML, offline.">
-<meta property="og:image" content="https://recul.chiuta.ro/assets/shots/atlas.jpg">
-<meta property="og:url" content="https://recul.chiuta.ro/">
+<meta property="og:description" content="2 048 de blueprint-uri interactive: de la eolipila lui Heron la motorul gravitațional al lui Fell, găuri de vierme și bule warp. Călătorie relativistă, arbore tehnologic, colonizarea Universului. Un singur fișier HTML, offline.">
+<meta property="og:image" content="https://recul.fediverse.ro/assets/og/recul-og.jpg">
+<meta property="og:image:secure_url" content="https://recul.fediverse.ro/assets/og/recul-og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RECUL — atlas de blueprints pentru motoare teoretice: 2 048 de fișe, 4 100+ destinații, 9 ere">
+<meta property="og:image" content="https://recul.fediverse.ro/assets/og/recul-square.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RECUL · Atlas de blueprints pentru motoare teoretice">
+<meta name="twitter:description" content="2 048 de blueprint-uri interactive pentru motoare reale, speculative și imaginate. Un singur fișier HTML, offline.">
+<meta name="twitter:image" content="https://recul.fediverse.ro/assets/og/recul-og.jpg">
+<meta name="theme-color" content="#0b1020">
 <style>
 :root{--bg:#0b1020;--panel:rgba(22,33,63,.72);--line:#2a3a66;--ink:#e8ecf8;--ink2:#a9b4d6;--acc:#5fd3ff;--acc2:#ffb454;--grad:linear-gradient(120deg,#5fd3ff,#b48cff 50%,#ffb454)}
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;background:radial-gradient(1200px 600px at 10% -10%,#1b2a5a 0%,transparent 55%),radial-gradient(900px 500px at 100% 0%,#2a1650 0%,transparent 60%),var(--bg);color:var(--ink);line-height:1.6}
@@ -43,7 +62,7 @@ footer{color:var(--ink2);font-size:.85rem;border-top:1px solid var(--line);margi
 <p class="sub">Atlas de blueprints pentru motoare teoretice — <strong>2 048</strong> de fișe interactive, de la eolipila lui Heron la motorul gravitațional al lui Fell, găuri de vierme, bule warp și dimensiuni compacte. Un singur fișier HTML, fără instalare, fără conturi, fără reclame, fără frontiere.</p>
 <div class="cta"><a class="btn p" href="recul.html">▶ Deschide atlasul</a><a class="btn" href="recul.html" download="RECUL.html">⬇ Descarcă pentru offline (2,4 MB)</a><a class="btn" href="https://github.com/chiuta/recul">GitHub</a><a class="btn" href="docs/GHID.md">Ghid</a></div>
 <div class="stats"><div class="stat"><b>2 048</b><span>blueprint-uri cu schemă 2D, model 3D, calculator și surse</span></div><div class="stat"><b>4 100+</b><span>destinații: de la lungimea Planck la orizontul cosmic</span></div><div class="stat"><b>9 ere</b><span>în arborele tehnologic, cu jurnal de bord</span></div><div class="stat"><b>330</b><span>acronime explicate în glosar și în text</span></div><div class="stat"><b>0</b><span>cereri către servere; totul rulează local</span></div></div>
-<p class="note">Versiune 8.0.1 · 30 decembrie 2026 · Apache-2.0 · Fiecare afirmație poartă o <em>perspectivă</em>: științific (verificat), prospectiv (inginerie posibilă), speculativ științific, ficțiune hard sau creativ/istoric — ca să știi mereu pe ce plan stai.</p>
+<p class="note">Versiune 8.0.2 · 30 decembrie 2026 · Apache-2.0 · Fiecare afirmație poartă o <em>perspectivă</em>: științific (verificat), prospectiv (inginerie posibilă), speculativ științific, ficțiune hard sau creativ/istoric — ca să știi mereu pe ce plan stai.</p>
 
 <h2>Ce conține</h2>
 <div class="grid">
@@ -58,6 +77,12 @@ footer{color:var(--ink2);font-size:.85rem;border-top:1px solid var(--line);margi
 <h2>Capturi</h2>
 <div class="shots"><img src="assets/shots/atlas.jpg" alt="Atlasul cu carduri de blueprint-uri" loading="lazy"><img src="assets/shots/detaliu.jpg" alt="Pagina unui blueprint: gaură de vierme de 10 000 km" loading="lazy"><img src="assets/shots/comparatie.jpg" alt="Comparație: clasament și tabel" loading="lazy"><img src="assets/shots/arbore.jpg" alt="Arborele tehnologic" loading="lazy"><img src="assets/shots/expansiune.jpg" alt="Expansiune: harta universului" loading="lazy"><img src="assets/shots/detaliu-light.jpg" alt="Tema luminoasă: RS-25" loading="lazy"></div>
 
+
+<h2 data-i18n-ro>Imagini pentru distribuire</h2>
+<p>Pentru WhatsApp, Telegram, Mastodon sau Facebook: linkul <code>https://recul.fediverse.ro/</code> aduce automat previzualizarea de mai jos; imaginile pătrate și cea verticală (status/story) pot fi trimise direct.</p>
+<div class="shots"><a href="assets/og/recul-og.jpg"><img src="assets/og/recul-og.jpg" alt="Previzualizare link 1200×630" loading="lazy"></a><a href="assets/og/recul-square.jpg"><img src="assets/og/recul-square.jpg" alt="Imagine pătrată pentru WhatsApp" loading="lazy"></a><a href="assets/og/share-arbore.jpg"><img src="assets/og/share-arbore.jpg" alt="Arborele tehnologic" loading="lazy"></a><a href="assets/og/share-expansiune.jpg"><img src="assets/og/share-expansiune.jpg" alt="Expansiune" loading="lazy"></a><a href="assets/og/share-comparatie.jpg"><img src="assets/og/share-comparatie.jpg" alt="Comparație" loading="lazy"></a><a href="assets/og/share-blueprint.jpg"><img src="assets/og/share-blueprint.jpg" alt="Un blueprint" loading="lazy"></a></div>
+<p><a class="btn" href="https://wa.me/?text=RECUL%20%C2%B7%20Atlas%20de%20blueprints%20pentru%20motoare%20teoretice%3A%202%20048%20de%20fi%C8%99e%20interactive%2C%20un%20singur%20fi%C8%99ier%2C%20offline%20https%3A%2F%2Frecul.fediverse.ro%2F" style="color:#25D366;border-color:#25D366">Trimite pe WhatsApp</a> <a class="btn" href="assets/og/share-story.jpg">Imagine verticală (status)</a></p>
+
 <h2>Cum e justificat</h2>
 <p>Fiecare fișă e marcată cu statutul fizic (consistent cu relativitatea generală · inginerie extremă · energie negativă · speculativ · infirmat experimental) și cu perspectiva. Fișele din cadrul <em>Ecoul Stringurilor</em> (romanul de debut al lui Alexio, TORNADA 2025) au patru justificări explicite: <span class="badges"><span style="color:#49d17d">ȘTIINȚIFIC</span><span style="color:#5fd3ff">PROSPECTIV</span><span style="color:#ffb454">CREATIV</span><span style="color:#b48cff">FICȚIUNE HARD</span></span>. Calculele rulează local din constantele CODATA și formulele citate; nimic nu părăsește browserul.</p>
 <p>Punctul de plecare: Shaun D. B. Fell, <em>The Gravitational Engine</em>, <a href="https://arxiv.org/abs/2612.13617">arXiv:2612.13617</a> (2026). Vezi <a href="CHANGELOG.md">istoricul versiunilor</a> și <a href="README.ro.md">README</a>.</p>
@@ -68,7 +93,7 @@ footer{color:var(--ink2);font-size:.85rem;border-top:1px solid var(--line);margi
 <p class="sub">An atlas of blueprints for theoretical propulsion engines — <strong>2,048</strong> interactive entries, from Hero's aeolipile to Fell's gravitational engine, wormholes, warp bubbles and compact dimensions. One HTML file, no install, no accounts, no ads, no borders.</p>
 <div class="cta"><a class="btn p" href="recul.html">▶ Open the atlas</a><a class="btn" href="recul.html" download="RECUL.html">⬇ Download for offline use (2.4 MB)</a><a class="btn" href="https://github.com/chiuta/recul">GitHub</a><a class="btn" href="docs/GUIDE.md">Guide</a></div>
 <div class="stats"><div class="stat"><b>2,048</b><span>blueprints with 2D schematic, 3D model, calculator and sources</span></div><div class="stat"><b>4,100+</b><span>destinations, from the Planck length to the cosmic horizon</span></div><div class="stat"><b>9 eras</b><span>in the technology tree, with a ship's log</span></div><div class="stat"><b>330</b><span>acronyms explained in the glossary and inline</span></div><div class="stat"><b>0</b><span>server requests; everything runs locally</span></div></div>
-<p class="note">Version 8.0.1 · 30 December 2026 · Apache-2.0 · The interface is in Romanian. Every statement carries a <em>perspective</em>: scientific (verified), prospective (feasible engineering), scientific speculation, hard science fiction or creative/historical.</p>
+<p class="note">Version 8.0.2 · 30 December 2026 · Apache-2.0 · The interface is in Romanian. Every statement carries a <em>perspective</em>: scientific (verified), prospective (feasible engineering), scientific speculation, hard science fiction or creative/historical.</p>
 <h2>What is inside</h2>
 <div class="grid">
 <div class="card"><h3>Atlas</h3><p>2,048 blueprints: chemical and nuclear rockets, electric propulsion, solar, laser and magnetic sails, fusion, antimatter, black holes, stellar engines, Kardashev I–V — plus subatomic-scale physics (radioisotope sails on 110 isotopes, 26 fusion reactions, 48 particles) and the theories of extra dimensions. Each with an animated 2D schematic, a 3D model, adjustable parameters, results from published formulae and sources.</p></div>
@@ -83,7 +108,7 @@ footer{color:var(--ink2);font-size:.85rem;border-top:1px solid var(--line);margi
 <p>Starting point: Shaun D. B. Fell, <em>The Gravitational Engine</em>, <a href="https://arxiv.org/abs/2612.13617">arXiv:2612.13617</a> (2026). See the <a href="CHANGELOG.md">changelog</a> and the <a href="README.md">README</a>.</p>
 </section>
 
-<footer>RECUL v8.0.1 · Apache-2.0 · Alexio · <a href="https://chiuta.ro/">chiuta.ro</a> · <a href="https://github.com/chiuta/recul">github.com/chiuta/recul</a></footer>
+<footer>RECUL v8.0.2 · Apache-2.0 · Alexio · <a href="https://chiuta.ro/">chiuta.ro</a> · <a href="https://github.com/chiuta/recul">github.com/chiuta/recul</a></footer>
 </main>
 <script>
 document.querySelectorAll('.lang a[data-l]').forEach(a=>a.onclick=e=>{e.preventDefault();const l=a.dataset.l;document.querySelectorAll('[data-lang]').forEach(s=>s.hidden=s.dataset.lang!==l);document.documentElement.lang=l;document.querySelectorAll('.lang a[data-l]').forEach(x=>x.innerHTML=x.dataset.l===l?'<b>'+x.textContent+'</b>':x.textContent);});

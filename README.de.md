@@ -4,7 +4,7 @@
 
 **Ein Atlas von Bauplänen theoretischer Antriebe, in einer einzigen HTML-Datei.**
 
-Version: 8.0.1 · Letzte Aktualisierung: 30. Dezember 2026 · Status: stabil (Oberfläche auf Rumänisch)
+Version: 8.0.2 · Letzte Aktualisierung: 30. Dezember 2026 · Status: stabil (Oberfläche auf Rumänisch)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -14,7 +14,7 @@ RECUL versammelt **2 048 interaktive Steckbriefe** von Antrieben — realen, spe
 
 ## Ausprobieren
 
-- Online: <https://recul.chiuta.ro/> (Präsentation) · <https://recul.chiuta.ro/recul.html> (der Atlas)
+- Online: <https://recul.fediverse.ro/> (Präsentation) · <https://recul.fediverse.ro/recul.html> (der Atlas)
 - Offline: `recul.html` herunterladen und in einem aktuellen Browser öffnen. Alles steckt in dieser einen Datei (2,4 MB).
 
 ## Inhalt

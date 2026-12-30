@@ -4,7 +4,7 @@
 
 **An atlas of blueprints for theoretical propulsion engines, in a single HTML file.**
 
-Version: 8.0.1 · Last updated: 30 December 2026 · Status: stable (interface in Romanian)
+Version: 8.0.2 · Last updated: 30 December 2026 · Status: stable (interface in Romanian)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -14,7 +14,7 @@ RECUL gathers **2,048 interactive blueprints** of propulsion engines — real, s
 
 ## Try it
 
-- Online: <https://recul.chiuta.ro/> (presentation) · <https://recul.chiuta.ro/recul.html> (the atlas)
+- Online: <https://recul.fediverse.ro/> (presentation) · <https://recul.fediverse.ro/recul.html> (the atlas)
 - Offline: download `recul.html` and open it in a recent browser. Everything is in that one file (2.4 MB).
 
 ## What is inside

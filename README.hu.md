@@ -4,7 +4,7 @@
 
 **Elméleti hajtóművek tervrajzainak atlasza, egyetlen HTML-fájlban.**
 
-Verzió: 8.0.1 · Utolsó frissítés: 2026. december 30. · Állapot: stabil (román nyelvű felület)
+Verzió: 8.0.2 · Utolsó frissítés: 2026. december 30. · Állapot: stabil (román nyelvű felület)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -14,7 +14,7 @@ A RECUL **2 048 interaktív adatlapot** gyűjt össze hajtóművekről — való
 
 ## Kipróbálás
 
-- Online: <https://recul.chiuta.ro/> (bemutató) · <https://recul.chiuta.ro/recul.html> (az atlasz)
+- Online: <https://recul.fediverse.ro/> (bemutató) · <https://recul.fediverse.ro/recul.html> (az atlasz)
 - Offline: töltsd le a `recul.html` fájlt, és nyisd meg egy friss böngészőben. Minden ebben az egy fájlban van (2,4 MB).
 
 ## Tartalom

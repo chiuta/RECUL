@@ -1,7 +1,7 @@
 # Ghid RECUL
 
 ## Deschidere
-- Online: https://recul.chiuta.ro/recul.html
+- Online: https://recul.fediverse.ro/recul.html
 - Offline: descarcă `recul.html` și deschide-l în browser. Nu are nevoie de rețea; verificarea de versiune (Despre → „Verifică actualizări”) e singura cerere, și doar la apăsare.
 
 ## Atlas

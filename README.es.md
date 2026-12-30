@@ -4,7 +4,7 @@
 
 **Un atlas de planos de motores de propulsión teóricos, en un solo archivo HTML.**
 
-Versión: 8.0.1 · Última actualización: 30 de diciembre de 2026 · Estado: estable (interfaz en rumano)
+Versión: 8.0.2 · Última actualización: 30 de diciembre de 2026 · Estado: estable (interfaz en rumano)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -14,7 +14,7 @@ RECUL reúne **2 048 fichas interactivas** de motores de propulsión — reales,
 
 ## Pruébalo
 
-- En línea: <https://recul.chiuta.ro/> (presentación) · <https://recul.chiuta.ro/recul.html> (el atlas)
+- En línea: <https://recul.fediverse.ro/> (presentación) · <https://recul.fediverse.ro/recul.html> (el atlas)
 - Sin conexión: descarga `recul.html` y ábrelo en un navegador reciente. Todo está en ese único archivo (2,4 MB).
 
 ## Qué contiene

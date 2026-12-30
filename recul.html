@@ -2,10 +2,35 @@
 <html lang="ro">
 <head>
 <meta charset="utf-8">
-<meta name="application-version" content="8.0.1">
+<meta name="application-version" content="8.0.2">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RECUL · Atlas de blueprints pentru motoare teoretice</title>
+<meta name="description" content="RECUL: 2 048 de blueprint-uri interactive pentru motoare de propulsie — reale, speculative și imaginate — cu simulator de călătorie relativistă, arbore tehnologic și colonizarea Universului. Un singur fișier HTML, offline, fără conturi, fără reclame.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="canonical" href="https://recul.fediverse.ro/recul.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="RECUL">
+<meta property="og:locale" content="ro_RO">
+<meta property="og:url" content="https://recul.fediverse.ro/recul.html">
+<meta property="og:title" content="RECUL · Atlas de blueprints pentru motoare teoretice">
+<meta property="og:description" content="2 048 de blueprint-uri interactive: de la eolipila lui Heron la motorul gravitațional al lui Fell, găuri de vierme și bule warp. Călătorie relativistă, arbore tehnologic, colonizarea Universului. Un singur fișier, offline.">
+<meta property="og:image" content="https://recul.fediverse.ro/assets/og/recul-og.jpg">
+<meta property="og:image:secure_url" content="https://recul.fediverse.ro/assets/og/recul-og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="RECUL — atlas de blueprints pentru motoare teoretice: 2 048 de fișe, 4 100+ destinații, 9 ere">
+<meta property="og:image" content="https://recul.fediverse.ro/assets/og/recul-square.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="RECUL · Atlas de blueprints pentru motoare teoretice">
+<meta name="twitter:description" content="2 048 de blueprint-uri interactive pentru motoare reale, speculative și imaginate. Un singur fișier HTML, offline.">
+<meta name="twitter:image" content="https://recul.fediverse.ro/assets/og/recul-og.jpg">
+<meta name="theme-color" content="#0b1020">
+
 <meta name="description" content="RECUL — blueprint-uri interactive și calculatoare fizice pentru motorul gravitațional Fell (superkick, rețea end-fire) și alte motoare teoretice de propulsie.">
 <style>
 :root{
@@ -314,6 +339,7 @@ select{max-width:min(100%,460px)}
 </div>
 <div class="fab fab-left" id="share">
   <button id="shareT" title="Distribuie" aria-label="Distribuie">⇪</button>
+  <button class="more" data-s="wa" title="WhatsApp" aria-label="Distribuie pe WhatsApp" style="color:#25D366;font-weight:800">W</button>
   <button class="more" data-s="x" title="X" aria-label="Distribuie pe X">𝕏</button>
   <button class="more" data-s="fb" title="Facebook" aria-label="Distribuie pe Facebook">f</button>
   <button class="more" data-s="masto" title="Mastodon" aria-label="Distribuie pe Mastodon">m</button>
@@ -324,7 +350,7 @@ select{max-width:min(100%,460px)}
 
 <script>
 'use strict';
-const VERSION='8.0.1';
+const VERSION='8.0.2';
 const C=299792458, G=6.6743e-11, HBAR=1.054571817e-34, KB=1.380649e-23, MSUN=1.9884e30, G0=9.80665, LY=9.4607e15, PC=3.0857e16, YEAR=3.15576e7, MP=1.67262e-27, AU=1.495978707e11, LSUN=3.828e26, TCMB=2.725;
 const PI=Math.PI;
 
@@ -6149,16 +6175,16 @@ function save(){try{localStorage.setItem('recul.ui',JSON.stringify({t:document.b
 try{const s=JSON.parse(localStorage.getItem('recul.ui')||'null');if(s){document.body.dataset.theme=s.t||'dark';$('#theme').value=s.t||'dark';if(s.c){document.body.dataset.contrast=s.c;$('#hc').checked=true;}document.body.dataset.motion=s.m||'on';$('#motion').checked=s.m!=='off';if(s.f){$('#fsz').value=s.f;document.documentElement.style.setProperty('--fs',s.f+'px');}}}catch(e){}
 if(matchMedia('(prefers-reduced-motion: reduce)').matches&&!localStorage.getItem('recul.ui')){document.body.dataset.motion='off';$('#motion').checked=false;}
 $('#shareT').onclick=()=>$('#share').classList.toggle('open');
-document.querySelectorAll('#share .more').forEach(b=>b.onclick=()=>{const u=encodeURIComponent(location.href.split('#')[0]),t=encodeURIComponent('RECUL · Atlas de blueprints pentru motoare teoretice');
-  const m={x:`https://twitter.com/intent/tweet?url=${u}&text=${t}`,fb:`https://www.facebook.com/sharer/sharer.php?u=${u}`,masto:`https://mastodonshare.com/?url=${u}&text=${t}`};
-  if(b.dataset.s==='copy'){navigator.clipboard&&navigator.clipboard.writeText(location.href);b.textContent='✓';setTimeout(()=>b.textContent='⧉',1200);}else window.open(m[b.dataset.s],'_blank','noopener');});
+document.querySelectorAll('#share .more').forEach(b=>b.onclick=()=>{const base=/^https?:/.test(location.protocol)?location.href.split('#')[0]:'https://recul.fediverse.ro/recul.html';const full=current?base+'#'+current.id:base;const u=encodeURIComponent(full),t=encodeURIComponent(current?`${current.name} — blueprint ${String(ENGINES.indexOf(current)+1).padStart(4,'0')} din RECUL, atlasul celor 2 048 de motoare teoretice`:'RECUL · Atlas de blueprints pentru motoare teoretice: 2 048 de fișe interactive, un singur fișier, offline');
+  const m={wa:`https://wa.me/?text=${t}%20${u}`,x:`https://twitter.com/intent/tweet?url=${u}&text=${t}`,fb:`https://www.facebook.com/sharer/sharer.php?u=${u}`,masto:`https://mastodonshare.com/?url=${u}&text=${t}`};
+  if(b.dataset.s==='copy'){navigator.clipboard&&navigator.clipboard.writeText(full);b.textContent='✓';setTimeout(()=>b.textContent='⧉',1200);}else window.open(m[b.dataset.s],'_blank','noopener');});
 window.addEventListener('scroll',()=>{$('#toTop').style.display=scrollY>400?'block':'none';});
 $('#toTop').onclick=()=>scrollTo({top:0,behavior:'smooth'});
 /* Buy me a coffee: after a few minutes of use, once per day */
 (function(){try{const last=localStorage.getItem('recul.bmc');const today=new Date().toDateString();if(last===today)return;setTimeout(()=>{$('#bmc').style.display='block';},4*60*1000);$('#bmc').onclick=()=>{localStorage.setItem('recul.bmc',today);$('#bmc').style.display='none';window.open('https://buymeacoffee.com/echo.of.the.strings','_blank','noopener');};}catch(e){}})();
 /* version / update check */
 $('#ver').textContent=VERSION;$('#ver2').textContent=VERSION;
-$('#chk').onclick=async()=>{$('#chkres').textContent='…';try{const urls=[];if(/^https?:/.test(location.protocol))urls.push(new URL('version.json',location.href).href);urls.push('https://recul.chiuta.ro/version.json');let j=null;for(const u of urls){try{const r=await fetch(u,{cache:'no-store'});if(r.ok){j=await r.json();break;}}catch(e){}}if(!j)throw new Error('offline');$('#chkres').textContent=j.version&&j.version!==VERSION?`Versiune nouă: ${j.version} → ${j.url||'chiuta.ro'}`:'Ai ultima versiune.';}catch(e){$('#chkres').textContent='Offline sau server indisponibil — nu s-a putut verifica.';}};
+$('#chk').onclick=async()=>{$('#chkres').textContent='…';try{const urls=[];if(/^https?:/.test(location.protocol))urls.push(new URL('version.json',location.href).href);urls.push('https://recul.fediverse.ro/version.json');let j=null;for(const u of urls){try{const r=await fetch(u,{cache:'no-store'});if(r.ok){j=await r.json();break;}}catch(e){}}if(!j)throw new Error('offline');$('#chkres').textContent=j.version&&j.version!==VERSION?`Versiune nouă: ${j.version} → ${j.url||'chiuta.ro'}`:'Ai ultima versiune.';}catch(e){$('#chkres').textContent='Offline sau server indisponibil — nu s-a putut verifica.';}};
 
 $('#ladder').innerHTML=Object.values(TECH).map(t=>`<div><b>${t[0]}</b> — ${t[1]}</div>`).join('');
 initState(); renderCards(); abbrify($('#tab-about'));
