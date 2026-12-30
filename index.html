@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="application-version" content="8.0.1">
+<title>RECUL · Atlas de blueprints pentru motoare teoretice</title>
+<meta name="description" content="RECUL: 2 048 de blueprint-uri interactive pentru motoare de propulsie — de la eolipila lui Heron la motorul gravitațional al lui Fell, găuri de vierme și bule warp — cu simulator de călătorie relativistă, arbore tehnologic, colonizarea Galaxiei și a Universului. Un singur fișier HTML, offline, fără conturi, fără reclame.">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<meta property="og:title" content="RECUL · Atlas de blueprints pentru motoare teoretice">
+<meta property="og:description" content="2 048 de blueprint-uri interactive, un singur fișier HTML, offline.">
+<meta property="og:image" content="https://recul.chiuta.ro/assets/shots/atlas.jpg">
+<meta property="og:url" content="https://recul.chiuta.ro/">
+<style>
+:root{--bg:#0b1020;--panel:rgba(22,33,63,.72);--line:#2a3a66;--ink:#e8ecf8;--ink2:#a9b4d6;--acc:#5fd3ff;--acc2:#ffb454;--grad:linear-gradient(120deg,#5fd3ff,#b48cff 50%,#ffb454)}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;background:radial-gradient(1200px 600px at 10% -10%,#1b2a5a 0%,transparent 55%),radial-gradient(900px 500px at 100% 0%,#2a1650 0%,transparent 60%),var(--bg);color:var(--ink);line-height:1.6}
+a{color:var(--acc)}main{max-width:1100px;margin:0 auto;padding:2rem 1.2rem 4rem}
+h1{font-size:clamp(2.2rem,6vw,4rem);margin:.2rem 0;letter-spacing:.14em;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:800}
+.sub{font-size:1.2rem;color:var(--ink2);max-width:60ch}
+.lang{display:flex;gap:.6rem;flex-wrap:wrap;font-size:.9rem;margin:.6rem 0 1.4rem}
+.cta{display:flex;gap:.8rem;flex-wrap:wrap;margin:1.4rem 0}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:999px;font-weight:700;text-decoration:none;border:1px solid var(--line);color:var(--ink);background:rgba(255,255,255,.04);transition:transform .15s}
+.btn.p{background:var(--grad);color:#061020;border-color:transparent}.btn:hover{transform:translateY(-2px)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.6rem;margin:1.4rem 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem}.stat b{display:block;font-size:1.6rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}.stat span{color:var(--ink2);font-size:.85rem}
+h2{margin:2.4rem 0 .6rem;font-size:1.5rem;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1rem}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1rem}.card h3{margin:.2rem 0 .4rem;font-size:1.05rem}.card p{margin:0;color:var(--ink2);font-size:.95rem}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:.8rem}.shots img{width:100%;border-radius:12px;border:1px solid var(--line);display:block}
+.badges span{display:inline-block;border:1px solid currentColor;border-radius:999px;padding:.1rem .6rem;font-size:.75rem;margin:.15rem .2rem 0 0;font-weight:700;letter-spacing:.04em}
+footer{color:var(--ink2);font-size:.85rem;border-top:1px solid var(--line);margin-top:3rem;padding-top:1rem}
+.note{background:rgba(95,211,255,.06);border-left:3px solid var(--acc);padding:.7rem 1rem;border-radius:0 12px 12px 0;max-width:72ch}
+[hidden]{display:none}
+</style>
+</head>
+<body>
+<main>
+<div class="lang"><a href="#" data-l="ro"><b>Română</b></a> · <a href="#" data-l="en">English</a> · <a href="README.fr.md">Français</a> · <a href="README.it.md">Italiano</a> · <a href="README.es.md">Español</a> · <a href="README.pt.md">Português</a> · <a href="README.de.md">Deutsch</a> · <a href="README.hu.md">Magyar</a></div>
+
+<section data-lang="ro">
+<h1>RECUL</h1>
+<p class="sub">Atlas de blueprints pentru motoare teoretice — <strong>2 048</strong> de fișe interactive, de la eolipila lui Heron la motorul gravitațional al lui Fell, găuri de vierme, bule warp și dimensiuni compacte. Un singur fișier HTML, fără instalare, fără conturi, fără reclame, fără frontiere.</p>
+<div class="cta"><a class="btn p" href="recul.html">▶ Deschide atlasul</a><a class="btn" href="recul.html" download="RECUL.html">⬇ Descarcă pentru offline (2,4 MB)</a><a class="btn" href="https://github.com/chiuta/recul">GitHub</a><a class="btn" href="docs/GHID.md">Ghid</a></div>
+<div class="stats"><div class="stat"><b>2 048</b><span>blueprint-uri cu schemă 2D, model 3D, calculator și surse</span></div><div class="stat"><b>4 100+</b><span>destinații: de la lungimea Planck la orizontul cosmic</span></div><div class="stat"><b>9 ere</b><span>în arborele tehnologic, cu jurnal de bord</span></div><div class="stat"><b>330</b><span>acronime explicate în glosar și în text</span></div><div class="stat"><b>0</b><span>cereri către servere; totul rulează local</span></div></div>
+<p class="note">Versiune 8.0.1 · 30 decembrie 2026 · Apache-2.0 · Fiecare afirmație poartă o <em>perspectivă</em>: științific (verificat), prospectiv (inginerie posibilă), speculativ științific, ficțiune hard sau creativ/istoric — ca să știi mereu pe ce plan stai.</p>
+
+<h2>Ce conține</h2>
+<div class="grid">
+<div class="card"><h3>Atlas</h3><p>2 048 de blueprint-uri: rachete chimice și nucleare, propulsie electrică, vele solare, laser și magnetice, fuziune, antimaterie, găuri negre, motoare stelare, Kardashev I–V — plus fizica la scară subatomică (vele radioizotopice pe 110 izotopi, 26 de reacții de fuziune, 48 de particule) și teoriile dimensiunilor suplimentare. Fiecare: schemă 2D animată, model 3D, parametri reglabili, rezultate din formulele publicate, surse.</p></div>
+<div class="card"><h3>Comparație</h3><p>17 metrici (α·c, Isp, F/P, γ, timp până la Proxima…), filtre după statut, perspectivă, categorie și nivel tehnologic, grafic, clasament, tabel cu coloane la alegere, export CSV, până la 6 motoare față în față.</p></div>
+<div class="card"><h3>Călătorie</h3><p>Cât de repede și cât de departe ajunge fiecare motor, relativist, spre 4 100+ destinații: Sistemul Solar, catalogul Celestia, Universul Observabil în 1D/2D/3D, locuri exotice de la 10⁻³⁵ m la orizontul cosmic.</p></div>
+<div class="card"><h3>Arbore</h3><p>Arbore tehnologic cu 9 ere (Pragul → Dincolo de ere) și 74 de noduri, fiecare cu poveste hard-SF, demonstrație, blueprint-uri deblocate, timp fizic minim, evenimente aleatorii și mod „ficțiune hard”.</p></div>
+<div class="card"><h3>Expansiune</h3><p>Colonizarea Galaxiei (percolare, biosfere, pădure întunecată) și a Universului în cosmologia ΛCDM: pentru fiecare galaxie afli dacă o atingi, când și <em>ce găsești la sosire</em> — sau că a fugit dincolo de orizont.</p></div>
+<div class="card"><h3>Sandbox · Scară · Dimensiuni · Cursă · Vizual · Univers · Glosar</h3><p>N corpuri în timp real cu relativitate și MOND, comparații la scară cu sunet, fizica în 0D–N-D, cursa tuturor navelor cu defecțiuni și reparații la distanță, hărțile Universului Observabil și glosarul acronimelor.</p></div>
+</div>
+
+<h2>Capturi</h2>
+<div class="shots"><img src="assets/shots/atlas.jpg" alt="Atlasul cu carduri de blueprint-uri" loading="lazy"><img src="assets/shots/detaliu.jpg" alt="Pagina unui blueprint: gaură de vierme de 10 000 km" loading="lazy"><img src="assets/shots/comparatie.jpg" alt="Comparație: clasament și tabel" loading="lazy"><img src="assets/shots/arbore.jpg" alt="Arborele tehnologic" loading="lazy"><img src="assets/shots/expansiune.jpg" alt="Expansiune: harta universului" loading="lazy"><img src="assets/shots/detaliu-light.jpg" alt="Tema luminoasă: RS-25" loading="lazy"></div>
+
+<h2>Cum e justificat</h2>
+<p>Fiecare fișă e marcată cu statutul fizic (consistent cu relativitatea generală · inginerie extremă · energie negativă · speculativ · infirmat experimental) și cu perspectiva. Fișele din cadrul <em>Ecoul Stringurilor</em> (romanul de debut al lui Alexio, TORNADA 2025) au patru justificări explicite: <span class="badges"><span style="color:#49d17d">ȘTIINȚIFIC</span><span style="color:#5fd3ff">PROSPECTIV</span><span style="color:#ffb454">CREATIV</span><span style="color:#b48cff">FICȚIUNE HARD</span></span>. Calculele rulează local din constantele CODATA și formulele citate; nimic nu părăsește browserul.</p>
+<p>Punctul de plecare: Shaun D. B. Fell, <em>The Gravitational Engine</em>, <a href="https://arxiv.org/abs/2612.13617">arXiv:2612.13617</a> (2026). Vezi <a href="CHANGELOG.md">istoricul versiunilor</a> și <a href="README.ro.md">README</a>.</p>
+</section>
+
+<section data-lang="en" hidden>
+<h1>RECUL</h1>
+<p class="sub">An atlas of blueprints for theoretical propulsion engines — <strong>2,048</strong> interactive entries, from Hero's aeolipile to Fell's gravitational engine, wormholes, warp bubbles and compact dimensions. One HTML file, no install, no accounts, no ads, no borders.</p>
+<div class="cta"><a class="btn p" href="recul.html">▶ Open the atlas</a><a class="btn" href="recul.html" download="RECUL.html">⬇ Download for offline use (2.4 MB)</a><a class="btn" href="https://github.com/chiuta/recul">GitHub</a><a class="btn" href="docs/GUIDE.md">Guide</a></div>
+<div class="stats"><div class="stat"><b>2,048</b><span>blueprints with 2D schematic, 3D model, calculator and sources</span></div><div class="stat"><b>4,100+</b><span>destinations, from the Planck length to the cosmic horizon</span></div><div class="stat"><b>9 eras</b><span>in the technology tree, with a ship's log</span></div><div class="stat"><b>330</b><span>acronyms explained in the glossary and inline</span></div><div class="stat"><b>0</b><span>server requests; everything runs locally</span></div></div>
+<p class="note">Version 8.0.1 · 30 December 2026 · Apache-2.0 · The interface is in Romanian. Every statement carries a <em>perspective</em>: scientific (verified), prospective (feasible engineering), scientific speculation, hard science fiction or creative/historical.</p>
+<h2>What is inside</h2>
+<div class="grid">
+<div class="card"><h3>Atlas</h3><p>2,048 blueprints: chemical and nuclear rockets, electric propulsion, solar, laser and magnetic sails, fusion, antimatter, black holes, stellar engines, Kardashev I–V — plus subatomic-scale physics (radioisotope sails on 110 isotopes, 26 fusion reactions, 48 particles) and the theories of extra dimensions. Each with an animated 2D schematic, a 3D model, adjustable parameters, results from published formulae and sources.</p></div>
+<div class="card"><h3>Compare</h3><p>17 metrics (α·c, Isp, F/P, γ, time to Proxima…), filters by status, perspective, category and tech level, chart, ranking, table with selectable columns, CSV export, up to 6 engines side by side.</p></div>
+<div class="card"><h3>Journey</h3><p>How fast and how far each engine gets, relativistically, to 4,100+ destinations: Solar System, the Celestia catalogue, the Observable Universe in 1D/2D/3D, exotic places from 10⁻³⁵ m to the cosmic horizon.</p></div>
+<div class="card"><h3>Tree</h3><p>A technology tree with 9 eras and 74 nodes, each with a hard-SF story, a demonstration, unlocked blueprints, a minimum physical build time, random events and a "hard fiction" mode.</p></div>
+<div class="card"><h3>Expansion</h3><p>Colonising the Galaxy (percolation, biospheres, dark forest) and the Universe in ΛCDM cosmology: for every galaxy you learn whether you reach it, when, and <em>what you find on arrival</em> — or that it slipped beyond the horizon.</p></div>
+<div class="card"><h3>Sandbox · Scale · Dimensions · Race · Visual · Universe · Glossary</h3><p>Real-time N-body with relativity and MOND, scale comparisons with sound, physics in 0D–N-D, a race of all ships with failures and remote repairs, the Observable Universe maps and the acronym glossary.</p></div>
+</div>
+<h2>Screenshots</h2>
+<div class="shots"><img src="assets/shots/atlas.jpg" alt="Atlas of blueprint cards" loading="lazy"><img src="assets/shots/detaliu.jpg" alt="A blueprint page: 10,000 km wormhole" loading="lazy"><img src="assets/shots/comparatie.jpg" alt="Compare: ranking and table" loading="lazy"><img src="assets/shots/arbore.jpg" alt="Technology tree" loading="lazy"><img src="assets/shots/expansiune.jpg" alt="Expansion: map of the universe" loading="lazy"><img src="assets/shots/detaliu-light.jpg" alt="Light theme: RS-25" loading="lazy"></div>
+<p>Starting point: Shaun D. B. Fell, <em>The Gravitational Engine</em>, <a href="https://arxiv.org/abs/2612.13617">arXiv:2612.13617</a> (2026). See the <a href="CHANGELOG.md">changelog</a> and the <a href="README.md">README</a>.</p>
+</section>
+
+<footer>RECUL v8.0.1 · Apache-2.0 · Alexio · <a href="https://chiuta.ro/">chiuta.ro</a> · <a href="https://github.com/chiuta/recul">github.com/chiuta/recul</a></footer>
+</main>
+<script>
+document.querySelectorAll('.lang a[data-l]').forEach(a=>a.onclick=e=>{e.preventDefault();const l=a.dataset.l;document.querySelectorAll('[data-lang]').forEach(s=>s.hidden=s.dataset.lang!==l);document.documentElement.lang=l;document.querySelectorAll('.lang a[data-l]').forEach(x=>x.innerHTML=x.dataset.l===l?'<b>'+x.textContent+'</b>':x.textContent);});
+if(/^en/.test(navigator.language)&&!/ro/.test(navigator.language))document.querySelector('.lang a[data-l="en"]').click();
+if('serviceWorker' in navigator&&/^https?:/.test(location.protocol))navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>

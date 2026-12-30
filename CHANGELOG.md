@@ -1,0 +1,43 @@
+# Istoric
+
+## 8.0.1 — 30 decembrie 2026
+
+Audit adversarial complet (toate cele 2 048 de fișe la valori implicite și la extremele fiecărui parametru, toate filele, teme, mobil) și reparații:
+
+- Normalizator de parametri la pornire (interval, scară logaritmică, NaN, pas 0): ~450 de fișe aveau valori implicite corupte de un logaritm dublu (RS-25 avea 6 N în loc de 2,28 MN).
+- Referințele încrucișate `[[id]]` și glosarul se aplică și la recalcularea rezultatelor; 0 referințe rupte.
+- Performanță: animațiile schițelor rulează doar pe cardul activ, fundal static când animațiile sunt oprite, modelul 3D respectă comutatorul; ~54 fps pe Atlas (de la 8).
+- Butonul Înapoi și legăturile directe către file; navigare cu săgeți între file; `aria-controls`, `aria-valuetext`, regiune `aria-live`, etichete pe butoanele cu pictograme, link „sari la conținut”.
+- Arborele se poate termina: era „Fizică nouă” are timpi finiți în mod ficțiune; viteze până la 10⁴⁸ ani/s; 15 id-uri corectate în listele de deblocare.
+- Glosarul nu mai marchează „RS-25”, „SM-65”, „12 CP”; fără opriri suplimentare la Tab.
+- Tema luminoasă: contrast corect pentru etichete, titluri și hărți. Mobil: butoanele plutitoare nu mai acoperă textul; nicio filă nu forțează derulare orizontală.
+- Expansiune: lista de ținte fără „orizonturi” și fără duplicate bilingve; Grupul Local tratat ca legat gravitațional; nivel Kardashev din fracția colonizată.
+- CSV cu numere parsabile; Δv plafonat afișat ca „≥ 0,99 c”; avertisment la împingere negativă; „—” pentru Kardashev sub 1 MW; diacritice cu virgulă peste tot; titluri SVG în cadru; numerotare uniformă #0001.
+- Verificarea de versiune citește `version.json` de pe același domeniu, apoi `recul.chiuta.ro`.
+
+## 8.0.0 — 30 decembrie 2026
+
+- 2 048 de blueprint-uri (de la 1 024), cu accent pe scara subatomică și pe călătoria „inter-dimensională”: fabrici calculate (110 vele radioizotopice, 26 de reacții de fuziune, 12 nuclee fisile, 30 de propelanți electrici, 46 de perechi chimice, vele și roiuri Dyson pe 38 de stele, asistențe și manevre Oberth pe 32 de corpuri, lifturi, mass drivere, fascicule de particule, misiuni spre 52 de ținte, ISRU, intrări atmosferice, colonii, 48 de particule, fizica în 0D–25D), dimensiuni compacte (10 raze), găuri de vierme (8 raze), bule warp (6 viteze), micro-găuri negre (9 mase), zboruri la 1 g (9 ținte) și ~430 de fișe statice.
+- Cadrul dimensional din *Ecoul Stringurilor*: 36 de fișe (ES-0 … ∞D), fiecare cu patru justificări — științific, prospectiv, creativ, ficțiune hard.
+- Perspectivă pe fiecare fișă (științific · prospectiv · speculativ științific · ficțiune hard · creativ/istoric), cu filtre.
+- Comparație: 17 metrici, selector de coloane, export CSV, filtre după perspectivă, liste lungi pliate.
+- Arbore tehnologic nou: 9 ere, 74 de noduri, poveste, demonstrație, coadă de cercetare, evenimente, timp fizic minim, mod ficțiune hard, pan/zoom.
+- Filă nouă **Expansiune**: colonizarea Galaxiei (percolare, biosfere, pădure întunecată) și a Universului în ΛCDM, cu „ce găsești la sosire”.
+- Filă nouă **Glosar** (~330 de acronime) și marcare automată în text.
+- Design refăcut (sticlă, gradient, fundal stelar), carduri încărcate progresiv, blocuri de text ca „lead”-uri și etichete.
+
+## 7.0.0 — 30 decembrie 2026
+
+- 1 024 de blueprint-uri din trecut, prezent și viitor îndepărtat; 4 164 de destinații, inclusiv locuri exotice de la scara subatomică la cea cosmologică.
+
+## 6.0.0 — 30 decembrie 2026
+
+- 512 tehnologii; destinațiile din Celestia, Universe Sandbox și aplicațiile recomandate; repararea erorii `replaceState` din previzualizare.
+
+## 5.1.0 — 30 decembrie 2026
+
+- Hărțile native 1D/2D/3D ale Universului Observabil.
+
+## 1.0.0 – 5.0.0 — 30 decembrie 2026
+
+- De la primele blueprint-uri pentru motorul gravitațional al lui Fell la 256 de fișe, cu modele 3D, implementare modelată, comparație dinamică, simulatorul Călătorie, Sandbox, Scară, Dimensiuni, Arbore, Cursă și Vizual.
