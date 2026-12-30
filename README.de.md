@@ -14,8 +14,8 @@ RECUL versammelt **2 048 interaktive Steckbriefe** von Antrieben — realen, spe
 
 ## Ausprobieren
 
-- Online: <https://recul.fediverse.ro/> (Präsentation) · <https://recul.fediverse.ro/recul.html> (der Atlas)
-- Offline: `recul.html` herunterladen und in einem aktuellen Browser öffnen. Alles steckt in dieser einen Datei (2,4 MB).
+- Online: <https://recul.fediverse.ro/> (Präsentation) · <https://recul.fediverse.ro/app/> (der Atlas)
+- Offline: `app/index.html` herunterladen und in einem aktuellen Browser öffnen. Alles steckt in dieser einen Datei (2,4 MB).
 
 ## Inhalt
 

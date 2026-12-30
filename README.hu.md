@@ -14,8 +14,8 @@ A RECUL **2 048 interaktív adatlapot** gyűjt össze hajtóművekről — való
 
 ## Kipróbálás
 
-- Online: <https://recul.fediverse.ro/> (bemutató) · <https://recul.fediverse.ro/recul.html> (az atlasz)
-- Offline: töltsd le a `recul.html` fájlt, és nyisd meg egy friss böngészőben. Minden ebben az egy fájlban van (2,4 MB).
+- Online: <https://recul.fediverse.ro/> (bemutató) · <https://recul.fediverse.ro/app/> (az atlasz)
+- Offline: töltsd le a `app/index.html` fájlt, és nyisd meg egy friss böngészőben. Minden ebben az egy fájlban van (2,4 MB).
 
 ## Tartalom
 

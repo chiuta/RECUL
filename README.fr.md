@@ -14,8 +14,8 @@ RECUL réunit **2 048 fiches interactives** de moteurs de propulsion — réels,
 
 ## Essayer
 
-- En ligne : <https://recul.fediverse.ro/> (présentation) · <https://recul.fediverse.ro/recul.html> (l'atlas)
-- Hors ligne : téléchargez `recul.html` et ouvrez-le dans un navigateur récent. Tout est dans ce seul fichier (2,4 Mo).
+- En ligne : <https://recul.fediverse.ro/> (présentation) · <https://recul.fediverse.ro/app/> (l'atlas)
+- Hors ligne : téléchargez `app/index.html` et ouvrez-le dans un navigateur récent. Tout est dans ce seul fichier (2,4 Mo).
 
 ## Contenu
 

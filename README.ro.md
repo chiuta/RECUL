@@ -14,8 +14,8 @@ RECUL adună **2 048 de blueprint-uri interactive** pentru motoare de propulsie 
 
 ## Încearcă
 
-- Online: <https://recul.fediverse.ro/> (prezentare) · <https://recul.fediverse.ro/recul.html> (atlasul)
-- Offline: descarcă `recul.html` și deschide-l într-un browser recent. Totul e în acest unic fișier (2,4 MB).
+- Online: <https://recul.fediverse.ro/> (prezentare) · <https://recul.fediverse.ro/app/> (atlasul)
+- Offline: descarcă `app/index.html` (salvează-l ca `recul.html`) și deschide-l într-un browser recent. Totul e în acest unic fișier (2,4 MB).
 
 ## Ce conține
 

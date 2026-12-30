@@ -12,4 +12,4 @@ The interface is in Romanian; this guide maps the tabs.
 - **Glosar (Glossary)** — ~330 acronyms.
 - **Aa panel** — theme, high contrast, motion, font size, text-to-speech. Keyboard: Tab/Enter, arrow keys between tabs; browser Back works on blueprints and tabs.
 
-Offline: download `recul.html`; the only network request is the on-demand version check (Despre → "Verifică actualizări").
+Offline: download `app/index.html`; the only network request is the on-demand version check (Despre → "Verifică actualizări").

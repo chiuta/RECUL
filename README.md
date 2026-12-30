@@ -14,8 +14,8 @@ RECUL gathers **2,048 interactive blueprints** of propulsion engines — real, s
 
 ## Try it
 
-- Online: <https://recul.fediverse.ro/> (presentation) · <https://recul.fediverse.ro/recul.html> (the atlas)
-- Offline: download `recul.html` and open it in a recent browser. Everything is in that one file (2.4 MB).
+- Online: <https://recul.fediverse.ro/> (presentation) · <https://recul.fediverse.ro/app/> (the atlas)
+- Offline: download `app/index.html` and open it in a recent browser. Everything is in that one file (2.4 MB).
 
 ## What is inside
 

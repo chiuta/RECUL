@@ -14,8 +14,8 @@ RECUL raccoglie **2 048 schede interattive** di motori di propulsione — reali,
 
 ## Provalo
 
-- Online: <https://recul.fediverse.ro/> (presentazione) · <https://recul.fediverse.ro/recul.html> (l'atlante)
-- Offline: scarica `recul.html` e aprilo in un browser recente. Tutto è in quell'unico file (2,4 MB).
+- Online: <https://recul.fediverse.ro/> (presentazione) · <https://recul.fediverse.ro/app/> (l'atlante)
+- Offline: scarica `app/index.html` e aprilo in un browser recente. Tutto è in quell'unico file (2,4 MB).
 
 ## Contenuto
 

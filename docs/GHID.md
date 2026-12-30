@@ -1,8 +1,8 @@
 # Ghid RECUL
 
 ## Deschidere
-- Online: https://recul.fediverse.ro/recul.html
-- Offline: descarcă `recul.html` și deschide-l în browser. Nu are nevoie de rețea; verificarea de versiune (Despre → „Verifică actualizări”) e singura cerere, și doar la apăsare.
+- Online: https://recul.fediverse.ro/app/
+- Offline: descarcă `app/index.html` (salvează-l ca `recul.html`) și deschide-l în browser. Nu are nevoie de rețea; verificarea de versiune (Despre → „Verifică actualizări”) e singura cerere, și doar la apăsare.
 
 ## Atlas
 Caută după nume, principiu sau autor; filtrează după statut fizic, nivel tehnologic (T0–T5) și perspectivă. Cardurile se încarcă progresiv la derulare; „încă 480” le aduce în bloc. Clic (sau Enter) deschide fișa.

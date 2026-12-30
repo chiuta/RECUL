@@ -2,6 +2,8 @@
 
 ## 8.0.2 — 30 decembrie 2026
 
+- Atlasul se servește acum la `https://recul.fediverse.ro/app/` (`app/index.html`); `recul.html` redirecționează acolo păstrând ancora `#id`. Imagini OG noi pentru pagina de prezentare, cu schițe reale din atlas și adresa recul.fediverse.ro.
+
 - Imagine de distribuit generată în aplicație (1080×1080, cu schița, statutul, perspectiva și primele rezultate ale fișei deschise, plus adresa `recul.fediverse.ro/recul.html#id`): butonul „⇪ Distribuie fișa” și butoanele WhatsApp/🖼 din bara laterală trimit imaginea prin meniul de partajare al telefonului (WhatsApp o primește ca imagine); pe desktop imaginea se descarcă și se deschide WhatsApp Web cu textul și linkul.
 
 - Domeniul oficial: **recul.fediverse.ro** (CNAME, legături, verificare de versiune).
