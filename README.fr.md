@@ -19,13 +19,13 @@ RECUL réunit **2 048 fiches interactives** de moteurs de propulsion — réels,
 
 ## Contenu
 
-- **Atlas** — 2 048 fiches : fusées chimiques et nucléaires, propulsion électrique, voiles solaires/laser/magnétiques, fusion, antimatière, trous noirs, moteurs stellaires, Kardashev I–V ; physique subatomique (110 isotopes, 26 réactions de fusion, 48 particules) ; théories des dimensions supplémentaires ; le cadre dimensionnel du roman *Ecoul Stringurilor*.
+- **Atlas** — 2 048 fiches : fusées chimiques et nucléaires, propulsion électrique, voiles solaires/laser/magnétiques, fusion, antimatière, trous noirs, moteurs stellaires, Kardashev I–V ; physique subatomique (138 isotopes, 26 réactions de fusion, 48 particules) ; théories des dimensions supplémentaires ; le cadre dimensionnel du roman *Ecoul Stringurilor*.
 - **Comparaison** — 17 métriques, filtres, graphique, classement, tableau configurable, export CSV.
 - **Voyage** — trajets relativistes vers 4 100+ destinations, de la longueur de Planck à l'horizon cosmique.
 - **Bac à sable**, **Échelle**, **Dimensions**, **Course**, **Visuel**, **Univers**.
 - **Arbre** — arbre technologique à 9 ères et 74 nœuds, avec récit hard-SF, démonstration, temps physique minimal, événements.
 - **Expansion** — colonisation de la Galaxie et de l'Univers en cosmologie ΛCDM : *ce que l'on trouve à l'arrivée* pour chaque galaxie.
-- **Glossaire** — ~330 acronymes expliqués.
+- **Glossaire** — 370+ acronymes expliqués.
 
 | | |
 |---|---|

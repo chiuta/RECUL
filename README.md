@@ -19,13 +19,13 @@ RECUL gathers **2,048 interactive blueprints** of propulsion engines — real, s
 
 ## What is inside
 
-- **Atlas** — 2,048 blueprints: chemical and nuclear rockets, electric propulsion, solar/laser/magnetic sails, fusion, antimatter, black holes, stellar engines, Kardashev I–V; subatomic physics (radioisotope sails on 110 isotopes, 26 fusion reactions, 12 fissile nuclei, 48 particles); extra-dimension theories and their tests; the dimensional framework of the novel *Ecoul Stringurilor* (ES-0 … ∞D) with four explicit justifications each.
+- **Atlas** — 2,048 blueprints: chemical and nuclear rockets, electric propulsion, solar/laser/magnetic sails, fusion, antimatter, black holes, stellar engines, Kardashev I–V; subatomic physics (radioisotope sails on 138 isotopes, 26 fusion reactions, 12 fissile nuclei, 48 particles); extra-dimension theories and their tests; the dimensional framework of the novel *Ecoul Stringurilor* (ES-0 … ∞D) with four explicit justifications each.
 - **Compare** — 17 metrics, filters, chart, ranking, configurable table, CSV export, side-by-side.
 - **Journey** — relativistic trips with any engine to 4,100+ destinations (Solar System, Celestia catalogue, Observable Universe 1D/2D/3D, exotic places from the Planck length to the cosmic horizon).
 - **Sandbox** — real-time N-body with 1PN relativity and MOND; **Scale** — comparisons with animation and sound; **Dimensions** — physics in 0D–N-D; **Race** — all ships competing with failures and remote repairs; **Visual**; **Universe** — the Observable Universe maps.
 - **Tree** — a technology tree with 9 eras and 74 nodes: story, demonstration, unlocked blueprints, minimum physical build time, events, research queue, hard-fiction mode.
 - **Expansion** — colonising the Galaxy (percolation model) and the Universe in ΛCDM cosmology: reach, arrival time and *what you find on arrival* for every galaxy.
-- **Glossary** — ~330 acronyms, also underlined inline with tooltips.
+- **Glossary** — 370+ acronyms, also underlined inline with tooltips.
 - Accessibility panel (theme, contrast, motion, font), share buttons, PWA, on-request update check.
 
 | | |

@@ -6065,7 +6065,7 @@ function renderCompare(){
   if(!$('#cmpFilters')){
     el.innerHTML=`<div class="panel">
       <h2>Comparație dinamică a celor ${ENGINES.length} de blueprint-uri</h2>
-      <p class="lead">Toate valorile sunt calculate în timp real din parametrii setați în fiecare blueprint. Filtrează după statut, perspectivă, categorie și nivel tehnologic; alege axele graficului; sortează tabelul după oricare dintre cele ${Object.keys(METRICS).length} metrici (impuls specific, împingere specifică, factor Lorentz, timp până la Proxima, nivel Kardashev…); alege coloanele; exportă CSV; bifează până la 6 motoare pentru comparația față în față cu toate rezultatele lor.</p>
+      <p class="lead">Toate valorile sunt calculate în timp real din parametrii setați în fiecare blueprint. Filtrează după statut, perspectivă, categorie și nivel tehnologic; alege axele graficului; sortează tabelul după oricare dintre cele ${Object.keys(METRICS).length} metrici numerice sau ${Object.keys(CMP_TEXT).length} coloane descriptive (impuls specific, împingere specifică, factor Lorentz, timp până la Proxima, nivel Kardashev…); alege coloanele; exportă CSV; bifează până la 6 motoare pentru comparația față în față cu toate rezultatele lor.</p>
       <div class="row" id="cmpFilters" style="margin:.6rem 0">
         <input type="search" id="cq" placeholder="Caută…" aria-label="Caută" style="flex:1;min-width:160px;background:var(--panel);border:1px solid var(--line);border-radius:999px;color:var(--ink);padding:.4rem .9rem">
         <select id="cst" aria-label="Statut"><option value="">Toate statutele</option>${Object.entries(STATUS).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select>

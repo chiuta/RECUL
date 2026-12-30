@@ -19,13 +19,13 @@ RECUL adună **2 048 de blueprint-uri interactive** pentru motoare de propulsie 
 
 ## Ce conține
 
-- **Atlas** — 2 048 de blueprint-uri: rachete chimice și nucleare, propulsie electrică, vele solare/laser/magnetice, fuziune, antimaterie, găuri negre, motoare stelare, Kardashev I–V; fizica subatomică (vele radioizotopice pe 110 izotopi, 26 de reacții de fuziune, 12 nuclee fisile, 48 de particule); teoriile dimensiunilor suplimentare și testele lor; cadrul dimensional din romanul *Ecoul Stringurilor* (ES-0 … ∞D), fiecare treaptă cu patru justificări explicite.
+- **Atlas** — 2 048 de blueprint-uri: rachete chimice și nucleare, propulsie electrică, vele solare/laser/magnetice, fuziune, antimaterie, găuri negre, motoare stelare, Kardashev I–V; fizica subatomică (vele radioizotopice pe 138 izotopi, 26 de reacții de fuziune, 12 nuclee fisile, 48 de particule); teoriile dimensiunilor suplimentare și testele lor; cadrul dimensional din romanul *Ecoul Stringurilor* (ES-0 … ∞D), fiecare treaptă cu patru justificări explicite.
 - **Comparație** — 17 metrici, filtre, grafic, clasament, tabel configurabil, export CSV, față în față.
 - **Călătorie** — zboruri relativiste cu orice motor spre 4 100+ destinații (Sistemul Solar, catalogul Celestia, Universul Observabil 1D/2D/3D, locuri exotice de la lungimea Planck la orizontul cosmic).
 - **Sandbox** — N corpuri în timp real cu relativitate 1PN și MOND; **Scară** — comparații cu animație și sunet; **Dimensiuni** — fizica în 0D–N-D; **Cursă** — toate navele în competiție, cu defecțiuni și reparații la distanță; **Vizual**; **Univers** — hărțile Universului Observabil.
 - **Arbore** — arbore tehnologic cu 9 ere și 74 de noduri: poveste, demonstrație, blueprint-uri deblocate, timp fizic minim, evenimente, coadă de cercetare, mod ficțiune hard.
 - **Expansiune** — colonizarea Galaxiei (model de percolare) și a Universului în cosmologia ΛCDM: pentru fiecare galaxie, dacă o atingi, când și *ce găsești la sosire*.
-- **Glosar** — ~330 de acronime, subliniate și în text, cu explicații la cursor.
+- **Glosar** — 370+ de acronime, subliniate și în text, cu explicații la cursor.
 - Panou de accesibilitate (temă, contrast, animații, font), butoane de distribuire, PWA, verificare de versiune la cerere.
 
 | | |

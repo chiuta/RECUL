@@ -2,6 +2,8 @@
 
 ## 8.0.2 — 30 decembrie 2026
 
+- Toate imaginile de distribuit (OG, pătrate, verticală) regenerate cu adresa recul.fediverse.ro și capturi actuale; cifrele din prezentare și README aliniate cu aplicația (370+ acronime, 138 de izotopi, 17 metrici numerice + 6 coloane descriptive).
+
 - Atlasul se servește acum la `https://recul.fediverse.ro/app/` (`app/index.html`); `recul.html` redirecționează acolo păstrând ancora `#id`. Imagini OG noi pentru pagina de prezentare, cu schițe reale din atlas și adresa recul.fediverse.ro.
 
 - Imagine de distribuit generată în aplicație (1080×1080, cu schița, statutul, perspectiva și primele rezultate ale fișei deschise, plus adresa `recul.fediverse.ro/recul.html#id`): butonul „⇪ Distribuie fișa” și butoanele WhatsApp/🖼 din bara laterală trimit imaginea prin meniul de partajare al telefonului (WhatsApp o primește ca imagine); pe desktop imaginea se descarcă și se deschide WhatsApp Web cu textul și linkul.
@@ -33,7 +35,7 @@ Audit adversarial complet (toate cele 2 048 de fișe la valori implicite și la 
 - Comparație: 17 metrici, selector de coloane, export CSV, filtre după perspectivă, liste lungi pliate.
 - Arbore tehnologic nou: 9 ere, 74 de noduri, poveste, demonstrație, coadă de cercetare, evenimente, timp fizic minim, mod ficțiune hard, pan/zoom.
 - Filă nouă **Expansiune**: colonizarea Galaxiei (percolare, biosfere, pădure întunecată) și a Universului în ΛCDM, cu „ce găsești la sosire”.
-- Filă nouă **Glosar** (~330 de acronime) și marcare automată în text.
+- Filă nouă **Glosar** (370+ de acronime) și marcare automată în text.
 - Design refăcut (sticlă, gradient, fundal stelar), carduri încărcate progresiv, blocuri de text ca „lead”-uri și etichete.
 
 ## 7.0.0 — 30 decembrie 2026

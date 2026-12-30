@@ -9,7 +9,7 @@ The interface is in Romanian; this guide maps the tabs.
 - **Sandbox** — real-time N-body (Newton, 1PN, MOND) with ships; **Scară (Scale)**; **Dimensiuni (Dimensions)**; **Cursă (Race)**; **Vizual (Visual)**; **Univers (Universe)** — Observable Universe maps.
 - **Arbore (Tree)** — run at 1 … 10⁴⁸ years/s, auto or pick targets (double-click / "Cercetează acum" / queue). Each node: story, demonstration, unlocked blueprints, prerequisites, cost, minimum physical build time. "Mod ficțiune hard" opens the New Physics era with finite costs (marked ✦). Drag to pan, wheel to zoom, ⤢ to fit.
 - **Expansiune (Expansion)** — pick an engine or speed, consolidation time τ, percolation probability p, biosphere ethics and dark-forest options; run. The Galaxy map shows the colonisation front; the Universe map shows every galaxy as reached, in flight or lost beyond the horizon. Click a galaxy for "what you find on arrival".
-- **Glosar (Glossary)** — ~330 acronyms.
+- **Glosar (Glossary)** — 370+ acronyms.
 - **Aa panel** — theme, high contrast, motion, font size, text-to-speech. Keyboard: Tab/Enter, arrow keys between tabs; browser Back works on blueprints and tabs.
 
 Offline: download `app/index.html`; the only network request is the on-demand version check (Despre → "Verifică actualizări").

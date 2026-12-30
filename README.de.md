@@ -19,13 +19,13 @@ RECUL versammelt **2 048 interaktive Steckbriefe** von Antrieben — realen, spe
 
 ## Inhalt
 
-- **Atlas** — 2 048 Baupläne: chemische und nukleare Raketen, elektrische Antriebe, Sonnen-/Laser-/Magnetsegel, Fusion, Antimaterie, Schwarze Löcher, Sternenmotoren, Kardaschow I–V; subatomare Physik (110 Isotope, 26 Fusionsreaktionen, 48 Teilchen); Theorien zusätzlicher Dimensionen; der Dimensionsrahmen des Romans *Ecoul Stringurilor*.
+- **Atlas** — 2 048 Baupläne: chemische und nukleare Raketen, elektrische Antriebe, Sonnen-/Laser-/Magnetsegel, Fusion, Antimaterie, Schwarze Löcher, Sternenmotoren, Kardaschow I–V; subatomare Physik (138 Isotope, 26 Fusionsreaktionen, 48 Teilchen); Theorien zusätzlicher Dimensionen; der Dimensionsrahmen des Romans *Ecoul Stringurilor*.
 - **Vergleich** — 17 Kennzahlen, Filter, Diagramm, Rangliste, konfigurierbare Tabelle, CSV-Export.
 - **Reise** — relativistische Reisen zu 4 100+ Zielen, von der Planck-Länge bis zum kosmischen Horizont.
 - **Sandbox**, **Maßstab**, **Dimensionen**, **Rennen**, **Visuell**, **Universum**.
 - **Baum** — Technologiebaum mit 9 Epochen und 74 Knoten, Hard-SF-Erzählung, Demonstration, physikalische Mindestbauzeit, Ereignisse.
 - **Expansion** — Besiedlung der Galaxis und des Universums in ΛCDM-Kosmologie: *was man bei der Ankunft vorfindet*, für jede Galaxie.
-- **Glossar** — ~330 erklärte Abkürzungen.
+- **Glossar** — 370+ erklärte Abkürzungen.
 
 | | |
 |---|---|

@@ -19,13 +19,13 @@ A RECUL **2 048 interaktív adatlapot** gyűjt össze hajtóművekről — való
 
 ## Tartalom
 
-- **Atlasz** — 2 048 tervrajz: kémiai és nukleáris rakéták, elektromos hajtás, nap-/lézer-/mágneses vitorlák, fúzió, antianyag, fekete lyukak, csillagmotorok, Kardasev I–V; szubatomi fizika (110 izotóp, 26 fúziós reakció, 48 részecske); extra dimenziók elméletei; az *Ecoul Stringurilor* regény dimenziókerete.
+- **Atlasz** — 2 048 tervrajz: kémiai és nukleáris rakéták, elektromos hajtás, nap-/lézer-/mágneses vitorlák, fúzió, antianyag, fekete lyukak, csillagmotorok, Kardasev I–V; szubatomi fizika (138 izotóp, 26 fúziós reakció, 48 részecske); extra dimenziók elméletei; az *Ecoul Stringurilor* regény dimenziókerete.
 - **Összehasonlítás** — 17 mutató, szűrők, grafikon, rangsor, testreszabható táblázat, CSV-export.
 - **Utazás** — relativisztikus utak 4 100+ célponthoz, a Planck-hossztól a kozmikus horizontig.
 - **Homokozó**, **Lépték**, **Dimenziók**, **Verseny**, **Vizuális**, **Univerzum**.
 - **Fa** — technológiai fa 9 korszakkal és 74 csomóponttal, hard-SF történettel, bemutatóval, minimális fizikai építési idővel, eseményekkel.
 - **Terjeszkedés** — a Galaxis és az Univerzum benépesítése ΛCDM-kozmológiában: *mit találsz megérkezéskor* minden galaxisnál.
-- **Szójegyzék** — ~330 magyarázott rövidítés.
+- **Szójegyzék** — 370+ magyarázott rövidítés.
 
 | | |
 |---|---|
