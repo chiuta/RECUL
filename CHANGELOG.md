@@ -1,5 +1,9 @@
 # Istoric
 
+## 9.1.2 — 31 decembrie 2026
+
+- Pe telefon, arborele tehnologic se derulează nativ, cu degetul (vertical și orizontal), în loc de tragere cu captură; derularea continuă pe pagină când ajungi la capăt. Pe desktop rămân tragerea și zoom-ul cu rotița.
+
 ## 9.1.1 — 31 decembrie 2026
 
 - Afișare pe telefon, tabletă și desktop: arborele tehnologic trece pe telefon într-o așezare verticală (erele una sub alta, nodurile pe două coloane, legăturile redesenate), statistici compacte și vedere pe 72 % din înălțimea ecranului; butoanele plutitoare coboară în rândul de jos până la 1 100 px, ca să nu acopere conținutul pe tablete; toate panourile cu două coloane (fișă, Cer, Univers, Exoplanete) trec pe o coloană sub 900 px; lista de exoplanete și fluxul Fediverse nu mai depășesc lățimea ecranului; lățime maximă de 1 500 px pe monitoare mari.

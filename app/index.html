@@ -316,7 +316,7 @@ select{max-width:min(100%,460px)}
 
 /* ===== responsive: telefon / tabletă / desktop ===== */
 @media(max-width:900px){.detail{grid-template-columns:1fr!important}}
-@media(max-width:720px){.t2view{height:72vh;min-height:420px}.t2stats{grid-template-columns:repeat(3,1fr);gap:.3rem}.t2stat{padding:.3rem .45rem;font-size:.7rem}.t2stat b{font-size:.85rem}.t2bar .btn{padding:.35rem .6rem}}
+@media(max-width:720px){.t2view{height:72vh;min-height:420px}.t2view.scrolly{overflow:auto;touch-action:pan-x pan-y pinch-zoom;cursor:default;-webkit-overflow-scrolling:touch;overscroll-behavior:auto}.t2view.scrolly .t2canvas{position:relative}.t2stats{grid-template-columns:repeat(3,1fr);gap:.3rem}.t2stat{padding:.3rem .45rem;font-size:.7rem}.t2stat b{font-size:.85rem}.t2bar .btn{padding:.35rem .6rem}}
 @media(min-width:721px) and (max-width:1100px){.t2layout{grid-template-columns:1fr}.t2view{height:560px}.t2side{max-height:none}.detail{gap:.8rem}main{padding:1rem 1rem}}
 @media(min-width:1500px){main{max-width:1500px;margin:0 auto}}
 </style>
@@ -433,7 +433,7 @@ select{max-width:min(100%,460px)}
 
 <script>
 'use strict';
-const VERSION='9.1.1';
+const VERSION='9.1.2';
 const C=299792458, G=6.6743e-11, HBAR=1.054571817e-34, KB=1.380649e-23, MSUN=1.9884e30, G0=9.80665, LY=9.4607e15, PC=3.0857e16, YEAR=3.15576e7, MP=1.67262e-27, AU=1.495978707e11, LSUN=3.828e26, TCMB=2.725;
 const PI=Math.PI;
 
@@ -5425,8 +5425,8 @@ function t2Layout(){T2L.pos={};T2L.eras=[];const vert=T2L.vertical=innerWidth<72
   const cv=$('#t2canvas');cv.style.width=T2L.W+'px';cv.style.height=T2L.H+'px';const svg=$('#t2edges');svg.setAttribute('viewBox',`0 0 ${T2L.W} ${T2L.H}`);svg.setAttribute('width',T2L.W);svg.setAttribute('height',T2L.H);}
 let _t2rz=null;addEventListener('resize',()=>{if(!$('#t2wrap'))return;clearTimeout(_t2rz);_t2rz=setTimeout(()=>{const v=T2L.vertical;t2Layout();if(v!==T2L.vertical){drawTree2(true);}t2Fit();},200);});
 function t2Fit(){const w=$('#t2wrap').clientWidth;TS.view={x:0,y:0,s:Math.max(0.5,Math.min(1,w/T2L.W))};t2ApplyView();}
-function t2ApplyView(){$('#t2canvas').style.transform=`translate(${TS.view.x}px,${TS.view.y}px) scale(${TS.view.s})`;}
-function t2Pan(){const w=$('#t2wrap');let drag=null;w.addEventListener('pointerdown',e=>{if(e.target.closest('.t2node'))return;drag={x:e.clientX-TS.view.x,y:e.clientY-TS.view.y};w.setPointerCapture(e.pointerId);});w.addEventListener('pointermove',e=>{if(!drag)return;TS.view.x=e.clientX-drag.x;TS.view.y=e.clientY-drag.y;t2ApplyView();});w.addEventListener('pointerup',()=>drag=null);w.addEventListener('pointercancel',()=>drag=null);w.addEventListener('wheel',e=>{e.preventDefault();const r=w.getBoundingClientRect();const mx=e.clientX-r.left,my=e.clientY-r.top;const s0=TS.view.s;const s1=Math.max(0.25,Math.min(2,s0*(e.deltaY<0?1.12:0.89)));TS.view.x=mx-(mx-TS.view.x)*s1/s0;TS.view.y=my-(my-TS.view.y)*s1/s0;TS.view.s=s1;t2ApplyView();},{passive:false});setTimeout(()=>{const w=$('#t2wrap').clientWidth;TS.view=T2L.vertical?{x:0,y:0,s:Math.min(1.1,w/T2L.W)}:{x:0,y:0,s:Math.min(1,Math.max(0.75,w/1300))};t2ApplyView();},50);}
+function t2ApplyView(){const w=$('#t2wrap');if(T2L.vertical){TS.view.x=0;TS.view.y=0;w.classList.add('scrolly');const c=$('#t2canvas');c.style.transform=`scale(${TS.view.s})`;c.style.height=T2L.H+'px';c.style.marginBottom=(-T2L.H*(1-TS.view.s))+'px';c.style.marginRight=(-T2L.W*(1-TS.view.s))+'px';}else{w.classList.remove('scrolly');const c=$('#t2canvas');c.style.transform=`translate(${TS.view.x}px,${TS.view.y}px) scale(${TS.view.s})`;c.style.marginBottom='';c.style.marginRight='';}}
+function t2Pan(){const w=$('#t2wrap');let drag=null;w.addEventListener('pointerdown',e=>{if(T2L.vertical||e.target.closest('.t2node'))return;drag={x:e.clientX-TS.view.x,y:e.clientY-TS.view.y};w.setPointerCapture(e.pointerId);});w.addEventListener('pointermove',e=>{if(!drag)return;TS.view.x=e.clientX-drag.x;TS.view.y=e.clientY-drag.y;t2ApplyView();});w.addEventListener('pointerup',()=>drag=null);w.addEventListener('pointercancel',()=>drag=null);w.addEventListener('wheel',e=>{e.preventDefault();const r=w.getBoundingClientRect();const mx=e.clientX-r.left,my=e.clientY-r.top;const s0=TS.view.s;const s1=Math.max(0.25,Math.min(2,s0*(e.deltaY<0?1.12:0.89)));TS.view.x=mx-(mx-TS.view.x)*s1/s0;TS.view.y=my-(my-TS.view.y)*s1/s0;TS.view.s=s1;t2ApplyView();},{passive:false});setTimeout(()=>{const w=$('#t2wrap').clientWidth;TS.view=T2L.vertical?{x:0,y:0,s:Math.min(1.1,w/T2L.W)}:{x:0,y:0,s:Math.min(1,Math.max(0.75,w/1300))};t2ApplyView();},50);}
 function drawTree2(full){
   const av=new Set(t2Available().map(n=>n[0]));const mult=t2Mult();
   if(full||!$('#t2nodes').children.length){

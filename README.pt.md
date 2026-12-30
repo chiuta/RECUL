@@ -4,7 +4,7 @@
 
 **Um atlas de projetos de motores de propulsão teóricos, num único ficheiro HTML.**
 
-Versão: 9.1.1 · Última atualização: 30 de dezembro de 2026 · Estado: estável (interface em romeno)
+Versão: 9.1.2 · Última atualização: 30 de dezembro de 2026 · Estado: estável (interface em romeno)
 
 ![RECUL](assets/shots/atlas.jpg)
 

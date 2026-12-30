@@ -4,7 +4,7 @@
 
 **Elméleti hajtóművek tervrajzainak atlasza, egyetlen HTML-fájlban.**
 
-Verzió: 9.1.1 · Utolsó frissítés: 2026. december 30. · Állapot: stabil (román nyelvű felület)
+Verzió: 9.1.2 · Utolsó frissítés: 2026. december 30. · Állapot: stabil (román nyelvű felület)
 
 ![RECUL](assets/shots/atlas.jpg)
 
