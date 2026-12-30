@@ -1,5 +1,19 @@
 # Istoric
 
+## 9.0.0 — 30 decembrie 2026
+
+Răspuns la recenzia onestă: mai puțin „prea mult, prea dens, prea puțin curatoriat”.
+
+- **Tur ghidat de 10 minute** — opt opriri, de la aburul lui Heron la motorul gravitațional al lui Fell și la gaura de vierme; invitație la prima vizită, buton permanent în Atlas.
+- **„Față de realitate”** — fiecare fișă arată puterea cerută ca fracție din consumul mondial de energie primară (≈ 620 EJ/an), în locuințe, mașini sau Sori, și împingerea în unități Falcon 9; două metrici noi în Comparație.
+- **Amprenta fișei** — paragraf unic pentru fiecare dintre cele 2 048 de fișe, calculat pe loc: locul în catalog după putere, viteză de evacuare, eficiență și timp până la Proxima, poziția în seria din care face parte, cel mai apropiat motor din fizica stabilită, avertisment după perspectivă. Cele zece fișe cu text prea scurt sau repetat au fost rescrise.
+- **Valori ipotetice marcate** — banner explicit și rezultate cu chenar galben punctat pentru fișele speculative, cu energie negativă, infirmate sau de ficțiune; fișele din *Ecoul Stringurilor* poartă o notă clară că sunt ficțiune hard.
+- **Comparație realistă implicit** — „doar fizică stabilită” bifat la pornire (1 544 de fișe), cu explicație; se debifează singur când alegi o perspectivă speculativă.
+- **Densitate** — file grupate (Explorează / Simulează / Înțelege), mod **Esențial** care pliază textele lungi și detaliile de implementare, filtru **Doar fizică** în Atlas, antet compact pe telefon.
+- **Interfață RO/EN** — comutator în antet; fișele rămân în română, cromul se traduce.
+- **Schiță 3D** — adâncime (ceață de profunzime), umbrire pe fațete, strălucire, grilă de sol și stele; etichetă onestă „Schiță 3D animată”.
+- Primul lot de carduri redus la 36 pentru un prim ecran mai rapid; iconița inclusă în fișier (zero cereri lipsă offline).
+
 ## 8.0.2 — 30 decembrie 2026
 
 - Toate imaginile de distribuit (OG, pătrate, verticală) regenerate cu adresa recul.fediverse.ro și capturi actuale; cifrele din prezentare și README aliniate cu aplicația (370+ acronime, 138 de izotopi, 17 metrici numerice + 6 coloane descriptive).

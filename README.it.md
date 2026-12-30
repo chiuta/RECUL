@@ -4,7 +4,7 @@
 
 **Un atlante di progetti di motori di propulsione teorici, in un unico file HTML.**
 
-Versione: 8.0.2 · Ultimo aggiornamento: 30 dicembre 2026 · Stato: stabile (interfaccia in romeno)
+Versione: 9.0.0 · Ultimo aggiornamento: 30 dicembre 2026 · Stato: stabile (interfaccia in romeno)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -20,7 +20,7 @@ RECUL raccoglie **2 048 schede interattive** di motori di propulsione — reali,
 ## Contenuto
 
 - **Atlante** — 2 048 schede: razzi chimici e nucleari, propulsione elettrica, vele solari/laser/magnetiche, fusione, antimateria, buchi neri, motori stellari, Kardashev I–V; fisica subatomica (138 isotopi, 26 reazioni di fusione, 48 particelle); teorie delle dimensioni extra; il quadro dimensionale del romanzo *Ecoul Stringurilor*.
-- **Confronto** — 17 metriche, filtri, grafico, classifica, tabella configurabile, esportazione CSV.
+- **Confronto** — 19 metriche, filtri, grafico, classifica, tabella configurabile, esportazione CSV.
 - **Viaggio** — viaggi relativistici verso 4 100+ destinazioni, dalla lunghezza di Planck all'orizzonte cosmico.
 - **Sandbox**, **Scala**, **Dimensioni**, **Gara**, **Visuale**, **Universo**.
 - **Albero** — albero tecnologico con 9 ere e 74 nodi, racconto hard-SF, dimostrazione, tempo fisico minimo, eventi.

@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RECUL · Atlas de blueprints pentru motoare teoretice</title>
 <meta name="description" content="RECUL: 2 048 de blueprint-uri interactive pentru motoare de propulsie — reale, speculative și imaginate — cu simulator de călătorie relativistă, arbore tehnologic și colonizarea Universului. Un singur fișier HTML, offline, fără conturi, fără reclame.">
-<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij48ZGVmcz48bGluZWFyR3JhZGllbnQgaWQ9ImciIHgxPSIwIiB5MT0iMCIgeDI9IjEiIHkyPSIxIj48c3RvcCBvZmZzZXQ9IjAiIHN0b3AtY29sb3I9IiM1ZmQzZmYiLz48c3RvcCBvZmZzZXQ9Ii41IiBzdG9wLWNvbG9yPSIjYjQ4Y2ZmIi8+PHN0b3Agb2Zmc2V0PSIxIiBzdG9wLWNvbG9yPSIjZmZiNDU0Ii8+PC9saW5lYXJHcmFkaWVudD48L2RlZnM+PHJlY3Qgd2lkdGg9IjEyOCIgaGVpZ2h0PSIxMjgiIHJ4PSIyOCIgZmlsbD0iIzBiMTAyMCIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iNjQiIHI9IjM0IiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWRhc2hhcnJheT0iNiA1Ii8+PGNpcmNsZSBjeD0iNjQiIGN5PSIzMCIgcj0iOSIgZmlsbD0iIzVmZDNmZiIvPjxjaXJjbGUgY3g9IjY0IiBjeT0iOTgiIHI9IjkiIGZpbGw9IiNmZmI0NTQiLz48cGF0aCBkPSJNNjQgNDh2MzJNNTYgNzJsOCAxMCA4LTEwIiBmaWxsPSJub25lIiBzdHJva2U9InVybCgjZykiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+PHBhdGggZD0iTTE4IDY0aC04TTExOCA2NGgtOCIgc3Ryb2tlPSIjYjQ4Y2ZmIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPgo=" type="image/svg+xml">
 <link rel="canonical" href="https://recul.fediverse.ro/app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="RECUL">
@@ -43,6 +43,37 @@
 html{font-size:var(--fs)}
 body{margin:0;background:radial-gradient(1200px 600px at 10% -10%,#1b2a5a 0%,var(--bg) 55%);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;line-height:1.5;min-height:100vh}
 [data-motion="off"] *{animation:none!important;transition:none!important}
+
+/* ===== v9: grupuri de file, tur, amprentă, realitate, mod esențial, EN ===== */
+.tgrp{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);align-self:center;margin:0 .1rem 0 .5rem;opacity:.8}
+.tgrp:first-child{margin-left:0}
+@media (max-width:760px){.tgrp{display:none}}
+.hdr-tools{gap:.3rem;margin-left:auto}
+nav.tabs{margin-left:0}
+.btn.sm{padding:.25rem .6rem;font-size:.8rem}
+.btn.on,.btn[aria-pressed="true"]{background:var(--acc);color:#061020;border-color:var(--acc)}
+.hint{display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;margin:.6rem 0 .2rem;padding:.7rem 1rem;border-radius:14px;background:linear-gradient(90deg,rgba(95,211,255,.12),rgba(180,140,255,.08));border:1px solid rgba(95,211,255,.3)}
+.tour{position:fixed;left:50%;bottom:1rem;transform:translateX(-50%);z-index:60;width:min(680px,calc(100vw - 1.5rem))}
+.tour-in{background:var(--glass,var(--panel));backdrop-filter:blur(14px);border:1px solid rgba(95,211,255,.45);border-radius:18px;padding:.9rem 1.1rem;box-shadow:0 10px 40px rgba(0,0,0,.5)}
+.tour-h{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;flex-wrap:wrap}
+.tour p{margin:.4rem 0;line-height:1.55}
+.hypo-banner{margin:.6rem 0;padding:.6rem .9rem;border-radius:12px;border:1px dashed currentColor;font-size:.92rem;line-height:1.5;background:rgba(255,180,84,.06)}
+.hypo-banner.p-hard{background:rgba(180,140,255,.08)}
+.out.hypo .tile{border-style:dashed;border-color:rgba(255,180,84,.55)}
+.out.hypo .tile .v{color:#ffd79a}
+[data-theme="light"] .out.hypo .tile .v{color:#8a5a00}
+.tile.reality{grid-column:1/-1;border-color:rgba(73,209,125,.5);background:linear-gradient(90deg,rgba(73,209,125,.08),transparent)}
+.sig ul{margin:.3rem 0 .4rem 1.1rem;padding:0;line-height:1.6}
+.sig li{margin:.2rem 0}
+.fold-more{display:none;margin:.2rem 0 .6rem}
+[data-view="min"] .fold{max-height:9.5em;overflow:hidden;-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent)}
+[data-view="min"] .fold.open{max-height:none;-webkit-mask-image:none;mask-image:none}
+[data-view="min"] .fold-more{display:inline-block}
+[data-view="min"] abbr.acro{text-decoration:none;border-bottom:0}
+[data-view="min"] .impl ol,[data-view="min"] .impl table,[data-view="min"] .impl ul{display:none}
+[data-view="min"] .impl::after{content:"Mod esențial: detaliile de implementare sunt ascunse — comută pe „Complet” din antet.";display:block;color:var(--ink2);font-size:.85rem}
+[data-view="min"] .card p{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
 a{color:var(--acc)}
 header{position:sticky;top:0;z-index:20;background:linear-gradient(180deg,rgba(11,16,32,.96),rgba(11,16,32,.85));backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:.6rem 1rem;display:flex;gap:1rem;align-items:center;flex-wrap:wrap}
 [data-theme="light"] header{background:rgba(244,246,252,.92)}
@@ -244,6 +275,17 @@ select{max-width:min(100%,460px)}
 [data-theme="light"] .t2view,[data-theme="light"] #exwrap{background:#eef2fb!important;border-color:#c9d2ea}
 [data-theme="light"] .t2node{background:rgba(255,255,255,.9)}
 [data-theme="light"] .notes b{background:rgba(10,111,179,.06)}
+
+@media (max-width:760px){
+  header{padding:.5rem .8rem;gap:.4rem}
+  header h1 small{display:none}
+  .hdr-tools{position:absolute;right:.7rem;top:.55rem;margin:0}
+  nav.tabs{flex-wrap:nowrap!important;overflow-x:auto;width:100%;padding-bottom:.15rem;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  nav.tabs::-webkit-scrollbar{display:none}
+  nav.tabs button{flex:0 0 auto}
+  .hint{font-size:.9rem}
+  .tour{bottom:4.2rem}
+}
 </style>
 </head>
 <body data-theme="dark" data-motion="on">
@@ -352,7 +394,7 @@ select{max-width:min(100%,460px)}
 
 <script>
 'use strict';
-const VERSION='8.0.2';
+const VERSION='9.0.0';
 const C=299792458, G=6.6743e-11, HBAR=1.054571817e-34, KB=1.380649e-23, MSUN=1.9884e30, G0=9.80665, LY=9.4607e15, PC=3.0857e16, YEAR=3.15576e7, MP=1.67262e-27, AU=1.495978707e11, LSUN=3.828e26, TCMB=2.725;
 const PI=Math.PI;
 
@@ -1155,8 +1197,11 @@ class View3D{
     const t=motion?(performance.now()-this.t0)/1000:0;
     if(this.auto&&motion)this.yaw+=this.speed*0.016;
     const ctx=this.ctx,W=this.cv.width,H=this.cv.height;
-    ctx.fillStyle=this.bg;ctx.fillRect(0,0,W,H);
-    let items;try{items=flat(this.build(t));}catch(e){items=[];}
+    const bgG=ctx.createRadialGradient(W*0.5,H*0.45,10,W*0.5,H*0.5,Math.max(W,H)*0.75);bgG.addColorStop(0,'#0e1e3f');bgG.addColorStop(1,this.bg);ctx.fillStyle=bgG;ctx.fillRect(0,0,W,H);
+    if(!this._stars){this._stars=[];let s=17;for(let i=0;i<90;i++){s=(s*1664525+1013904223)>>>0;const x=(s%1000)/1000;s=(s*1664525+1013904223)>>>0;const y=(s%1000)/1000;this._stars.push([x,y,(i%6)?.8:1.6]);}}
+    ctx.fillStyle='rgba(255,255,255,.55)';for(const [sx,sy,sr] of this._stars){ctx.beginPath();ctx.arc(sx*W,sy*H,sr*(W/600),0,2*PI);ctx.fill();}
+    {const g=[];const n=6;for(let i=-n;i<=n;i++){g.push({t:'poly',pts:[[i/n*1.6,-0.9,-1.6],[i/n*1.6,-0.9,1.6]],c:'rgba(95,211,255,.10)',w:1});g.push({t:'poly',pts:[[-1.6,-0.9,i/n*1.6],[1.6,-0.9,i/n*1.6]],c:'rgba(95,211,255,.10)',w:1});}this._grid=g;}
+    let items;try{items=flat(this.build(t));}catch(e){items=[];}items=this._grid.concat(items);
     const S=Math.min(W,H)*0.34*this.zoom;
     const drawn=items.map(it=>{
       let z=0,pr;
@@ -1165,13 +1210,14 @@ class View3D{
       else {pr=it.pts.map(p=>this.project(p));z=pr.reduce((s,q)=>s+q[2],0)/pr.length;}
       return {it,pr,z};
     }).sort((a,b)=>b.z-a.z);
-    for(const {it,pr} of drawn){
-      ctx.globalAlpha=1;
-      if(it.t==='sphere'){const [x,y,,f]=pr;const r=Math.max(1.2,it.r*S*f);const g=ctx.createRadialGradient(x-r*0.35,y-r*0.35,r*0.1,x,y,r);g.addColorStop(0,'#fff');g.addColorStop(0.25,it.c);g.addColorStop(1,'#000');ctx.globalAlpha=it.o??1;ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,2*PI);ctx.fill();}
+    const zs=drawn.map(d=>d.z);const zmin=Math.min(...zs,0),zmax=Math.max(...zs,0.001);
+    for(const {it,pr,z} of drawn){
+      const depth=(z-zmin)/(zmax-zmin||1);const fog=0.55+0.45*(1-depth);ctx.globalAlpha=fog;
+      if(it.t==='sphere'){const [x,y,,f]=pr;const r=Math.max(1.2,it.r*S*f);if(r>6){ctx.globalAlpha=0.35*fog;ctx.fillStyle=it.c;ctx.beginPath();ctx.arc(x,y,r*1.25,0,2*PI);ctx.fill();}const g=ctx.createRadialGradient(x-r*0.35,y-r*0.35,r*0.1,x,y,r);g.addColorStop(0,'#fff');g.addColorStop(0.25,it.c);g.addColorStop(1,'#000');ctx.globalAlpha=(it.o??1)*fog;ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,2*PI);ctx.fill();}
       else if(it.t==='line'||it.t==='arrow'){const [a,b]=pr;ctx.strokeStyle=it.c;ctx.lineWidth=it.w*((a[3]+b[3])/2);ctx.setLineDash(it.dash||[]);ctx.beginPath();ctx.moveTo(a[0],a[1]);ctx.lineTo(b[0],b[1]);ctx.stroke();ctx.setLineDash([]);
         if(it.t==='arrow'){const ang=Math.atan2(b[1]-a[1],b[0]-a[0]);const L=8*b[3];ctx.fillStyle=it.c;ctx.beginPath();ctx.moveTo(b[0],b[1]);ctx.lineTo(b[0]-L*Math.cos(ang-0.4),b[1]-L*Math.sin(ang-0.4));ctx.lineTo(b[0]-L*Math.cos(ang+0.4),b[1]-L*Math.sin(ang+0.4));ctx.fill();}}
       else if(it.t==='poly'){ctx.strokeStyle=it.c;ctx.lineWidth=it.w;ctx.setLineDash(it.dash||[]);ctx.beginPath();pr.forEach((q,i)=>i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]));ctx.stroke();ctx.setLineDash([]);}
-      else if(it.t==='fill'){ctx.globalAlpha=it.o;ctx.fillStyle=it.c;ctx.beginPath();pr.forEach((q,i)=>i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]));ctx.closePath();ctx.fill();}
+      else if(it.t==='fill'){let sh=1;if(it.pts&&it.pts.length>=3){const a=it.pts[0],b=it.pts[1],c=it.pts[2];const u=[b[0]-a[0],b[1]-a[1],b[2]-a[2]],v=[c[0]-a[0],c[1]-a[1],c[2]-a[2]];const nx=u[1]*v[2]-u[2]*v[1],ny=u[2]*v[0]-u[0]*v[2],nz=u[0]*v[1]-u[1]*v[0];const L=Math.hypot(nx,ny,nz)||1;const lx=-0.5,ly=0.7,lz=-0.5;sh=0.6+0.4*Math.abs((nx*lx+ny*ly+nz*lz)/L/Math.hypot(lx,ly,lz));}ctx.globalAlpha=(it.o??1)*fog;ctx.fillStyle=it.c;ctx.filter=`brightness(${sh.toFixed(2)})`;ctx.beginPath();pr.forEach((q,i)=>i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]));ctx.closePath();ctx.fill();ctx.filter='none';}
       else if(it.t==='wave'){const [x,y,,f]=pr;const ph=((t*0.5)%1);for(let k=0;k<3;k++){const q=(ph+k/3)%1;ctx.globalAlpha=(1-q)*(it.o??0.6);ctx.strokeStyle=it.c;ctx.lineWidth=1;ctx.beginPath();ctx.arc(x,y,(0.1+q*it.r)*S*f,0,2*PI);ctx.stroke();}}
       else if(it.t==='label'){const [x,y]=pr;ctx.fillStyle=it.c;ctx.font='11px ui-monospace,Menlo,monospace';ctx.fillText(it.text,x+6,y-6);}
     }
@@ -4216,17 +4262,17 @@ const ISO=[
  ['iso_ta180m','Ta-180m — izomerul „etern”',180,'b-',0.075,1e15*YR,'Ta-180m: singurul izomer nuclear primordial; t½ > 10¹⁵ ani; cel mai rar izotop natural.'],
  ['iso_hf178m2','Hf-178m2 — izomerul armei imposibile',178,'b-',2.446,31*YR,'Hf-178m2: 2,4 MeV stocați în izomer (31 ani); „declanșarea” cu raze X (Collins 1999) a fost infirmată — vezi [[isomer]].'],
  ['iso_og294','Velă cu oganesson-294 (insula stabilității?)',294,'a',11.65,0.0007,'Elementul 118: 5 atomi produși vreodată, 0,7 ms; α de 11,7 MeV — cel mai energic recul al tabelului.'],
- ['iso_ts294','Velă cu tennessine-294',294,'a',10.81,0.051,'Elementul 117 (2010, Dubna–Oak Ridge).'],
- ['iso_lv293','Velă cu livermorium-293',293,'a',10.54,0.057,'Elementul 116.'],
+ ['iso_ts294','Velă cu tennessine-294',294,'a',10.81,0.051,'Elementul 117 (2010, Dubna–Oak Ridge): ținta de berkeliu-249 a fost produsă în 250 de zile la ORNL — recordul de logistică nucleară al tabelului.'],
+ ['iso_lv293','Velă cu livermorium-293',293,'a',10.54,0.057,'Elementul 116 (Dubna–Livermore, 2000): 57 ms; recul α de 10,5 MeV — mai slab decât oganessonul, dar cu de 80 de ori mai multe nuclee produse.'],
  ['iso_mc290','Velă cu moscovium-290',290,'a',9.95,0.65,'Elementul 115 (ipotezele „Lazar” sunt pseudoștiință; realitatea: 0,65 s).'],
  ['iso_fl289','Velă cu flerovium-289',289,'a',9.82,1.9,'Elementul 114: 1,9 s — cel mai longeviv supragreu confirmat; „insula” ar fi la N = 184.'],
- ['iso_nh286','Velă cu nihonium-286',286,'a',9.63,9.5,'Elementul 113 (RIKEN, 2004–2012).'],
- ['iso_cn285','Velă cu copernicium-285',285,'a',9.15,28,'Elementul 112: 28 s.'],
- ['iso_rg282','Velă cu roentgenium-282',282,'a',9.0,100,'Elementul 111: ~100 s.'],
- ['iso_ds281','Velă cu darmstadtium-281',281,'a',8.73,12.7,'Elementul 110.'],
- ['iso_mt278','Velă cu meitnerium-278',278,'a',9.4,4.5,'Elementul 109.'],
+ ['iso_nh286','Velă cu nihonium-286',286,'a',9.63,9.5,'Elementul 113 (RIKEN, 2004–2012): trei atomi în nouă ani de fascicul; primul element numit în Asia. t½ = 9,5 s, suficient cât o filă de atlas, nu cât o velă.'],
+ ['iso_cn285','Velă cu copernicium-285',285,'a',9.15,28,'Elementul 112: 28 s; experimentele de adsorbție pe aur (2007) l-au arătat volatil ca mercurul — un „gaz nobil-metal”.'],
+ ['iso_rg282','Velă cu roentgenium-282',282,'a',9.0,100,'Elementul 111: ~100 s, cel mai lung t½ al grupului 11 artificial; recul α de 9,0 MeV, intermediar între Ds și Cn.'],
+ ['iso_ds281','Velă cu darmstadtium-281',281,'a',8.73,12.7,'Elementul 110 (GSI, 1994): 12,7 s; nucleu deformat, nu sferic — motiv pentru care α-ul lui e cel mai „moale” dintre supragrele de aici.'],
+ ['iso_mt278','Velă cu meitnerium-278',278,'a',9.4,4.5,'Elementul 109 (GSI, 1982): descoperit cu un singur atom; 4,5 s. Singurul supragreu numit după o femeie, Lise Meitner.'],
  ['iso_hs277','Velă cu hassium-277',277,'a',8.9,12,'Elementul 108 (Hs-269: 10 s).'],
- ['iso_bh274','Velă cu bohrium-274',274,'a',8.8,54,'Elementul 107.'],
+ ['iso_bh274','Velă cu bohrium-274',274,'a',8.8,54,'Elementul 107 (GSI, 1981): 54 s, cel mai longeviv din rândul 7 după seaborgiu; chimia lui confirmă locul în grupa 7 (oxiclorură volatilă, 2000).'],
  ['iso_sg271','Velă cu seaborgium-271',271,'a',8.5,120,'Elementul 106: primul numit după un om în viață.'],
  ['iso_db268','Velă cu dubnium-268',268,'sf',200,1.16e5,'Elementul 105: Db-268 trăiește 32 h — chimia lui s-a făcut atom cu atom.'],
  ['iso_rf267','Velă cu rutherfordium-267',267,'sf',200,4700,'Elementul 104.'],
@@ -4474,10 +4520,10 @@ const MDRV=[ // id, nume, M, R, atm
  ['md_mars','Marte',6.4171e23,3.3895e6,true,'5 km/s prin 6 mbar: nevoie de ieșire la 20+ km (Olympus Mons?).'],
  ['md_mercury','Mercur',3.3011e23,2.4397e6,false,'4,25 km/s, energie solară de 9 kW/m²: șantierul Dyson ([[mercury_solar_industry]]).'],
  ['md_ceres','Ceres',9.38e20,4.7e5,false,'0,51 km/s: pistă de 13 m la 1 000 g.'],
- ['md_vesta','Vesta',2.59e20,2.6e5,false,'0,36 km/s.'],
+ ['md_vesta','Vesta',2.59e20,2.6e5,false,'0,36 km/s: pistă de 6,6 m la 1 000 g; Vesta a fost deja vizitată (Dawn, 2011–2012) și are o crustă bazaltică utilă pentru șina sinterizată.'],
  ['md_phobos','Phobos',1.0659e16,1.1e4,false,'11 m/s: un om poate arunca piatra pe orbită.'],
  ['md_europa','Europa',4.8e22,1.5608e6,false,'2,0 km/s; radiații de 5 Sv/zi la suprafață.'],
- ['md_ganymede','Ganymede',1.4819e23,2.6341e6,false,'2,74 km/s.'],
+ ['md_ganymede','Ganymede',1.4819e23,2.6341e6,false,'2,74 km/s: cea mai mare lună a sistemului, cu câmp magnetic propriu — șina trebuie izolată de inducția joviană; ocean sub 150 km de gheață.'],
  ['md_callisto','Callisto',1.0759e23,2.4103e6,false,'2,44 km/s, fără radiații: portul exterior al sistemului jovian.'],
  ['md_titan','Titan',1.3452e23,2.5747e6,true,'2,64 km/s prin 1,5 bar de azot: aerodinamic greu; dar avioanele zboară ușor.'],
  ['md_io','Io',8.93e22,1.8216e6,false,'2,56 km/s; sulf și radiații.'],
@@ -5963,17 +6009,17 @@ function normParam(q){ // repară definiții inconsistente: v în afara [min,max
   return q;}
 function initState(){ENGINES.forEach(e=>{state[e.id]={};e.params.forEach(q=>{normParam(q);state[e.id][q.k]=q.log?Math.pow(10,q.v):q.v;});});}
 function pval(e,q){return state[e.id][q.k];}
-let CARD_LIST=[],CARD_SHOWN=0;const CARD_CHUNK=72;
+let CARD_LIST=[],CARD_SHOWN=0;const CARD_CHUNK=72;const CARD_FIRST=36;
 function cardHTML(e){return `<article class="card" tabindex="0" data-id="${e.id}" style="--i:${(CARD_SHOWN%CARD_CHUNK)}">
     <div class="mini">${e.sketch(state[e.id])}</div>
     <h3><span class="num">${String(ENGINES.indexOf(e)+1).padStart(4,'0')}</span> ${e.name}</h3>
     <span class="row" style="gap:.3rem"><span class="badge ${STATUS[e.status][1]}">${STATUS[e.status][0]}</span>${perspBadge(e)} ${IMPL[e.id]?`<span class="badge" style="color:var(--ink2)">${IMPL[e.id].nivel[0].split(' ')[0]}</span>`:''}</span>
     <p>${e.tag}</p></article>`;}
-function appendCards(){const frag=document.createElement('div');const slice=CARD_LIST.slice(CARD_SHOWN,CARD_SHOWN+CARD_CHUNK);frag.innerHTML=xref(slice.map(e=>{const s=cardHTML(e);CARD_SHOWN++;return s;}).join(''));abbrify(frag);while(frag.firstChild)$('#cards').appendChild(frag.firstChild);$('#cardsMore').innerHTML=CARD_SHOWN<CARD_LIST.length?`${CARD_SHOWN} / ${CARD_LIST.length} afișate — derulează pentru mai multe · <a href="#" id="cardsAll">încă ${Math.min(480,CARD_LIST.length-CARD_SHOWN)}</a>`:'';const ca=$('#cardsAll');if(ca)ca.onclick=ev=>{ev.preventDefault();for(let i=0;i<Math.ceil(480/CARD_CHUNK)&&CARD_SHOWN<CARD_LIST.length;i++)appendCards();};}
+function appendCards(){const frag=document.createElement('div');const slice=CARD_LIST.slice(CARD_SHOWN,CARD_SHOWN+(CARD_SHOWN?CARD_CHUNK:CARD_FIRST));frag.innerHTML=xref(slice.map(e=>{const s=cardHTML(e);CARD_SHOWN++;return s;}).join(''));abbrify(frag);while(frag.firstChild)$('#cards').appendChild(frag.firstChild);$('#cardsMore').innerHTML=CARD_SHOWN<CARD_LIST.length?`${CARD_SHOWN} / ${CARD_LIST.length} afișate — derulează pentru mai multe · <a href="#" id="cardsAll">încă ${Math.min(480,CARD_LIST.length-CARD_SHOWN)}</a>`:'';const ca=$('#cardsAll');if(ca)ca.onclick=ev=>{ev.preventDefault();for(let i=0;i<Math.ceil(480/CARD_CHUNK)&&CARD_SHOWN<CARD_LIST.length;i++)appendCards();};}
 let cardsIO=null;
 function renderCards(){
   const q=($('#q').value||'').toLowerCase(); const st=$('#fstatus').value; const tl=$('#ftech').value; const pe=($('#fpersp')||{}).value||'';
-  CARD_LIST=ENGINES.filter(e=>(!st||e.status===st)&&(!pe||perspOf(e)===pe)&&(!tl||(IMPL[e.id]&&IMPL[e.id].nivel[0].startsWith(tl)))&&(!q||(e.name+' '+e.tag+' '+e.notes+' '+JSON.stringify(IMPL[e.id]||'')).toLowerCase().includes(q)));
+  CARD_LIST=ENGINES.filter(e=>(!ONLYPHYS||isPhys(e))&&(!st||e.status===st)&&(!pe||perspOf(e)===pe)&&(!tl||(IMPL[e.id]&&IMPL[e.id].nivel[0].startsWith(tl)))&&(!q||(e.name+' '+e.tag+' '+e.notes+' '+JSON.stringify(IMPL[e.id]||'')).toLowerCase().includes(q)));
   $('#count').textContent=CARD_LIST.length+' / '+ENGINES.length+' blueprint-uri';
   $('#cards').innerHTML='';CARD_SHOWN=0;appendCards();
   if(!cardsIO){cardsIO=new IntersectionObserver(en=>{if(en[0].isIntersecting&&CARD_SHOWN<CARD_LIST.length)appendCards();},{rootMargin:'1500px'});cardsIO.observe($('#cardsMore'));}
@@ -5994,26 +6040,26 @@ function renderDetail(){
       <h2>${e.name}</h2>
       <p class="src">${e.tag}</p>
       <div class="blueprint" id="bp">${e.sketch(p)}</div>
-      ${SCENES[e.id]?`<h4>Model 3D animat</h4><canvas class="c3d" id="c3d" aria-label="Model 3D al motorului"></canvas>`:''}
+      ${SCENES[e.id]?`<h4>Schiță 3D animată <span class="src" style="font-weight:400;text-transform:none;letter-spacing:0;font-size:.78rem">· trage pentru a roti · rotiță pentru zoom · dublu-clic pentru pauză</span></h4><canvas class="c3d" id="c3d" aria-label="Schiță 3D a motorului"></canvas>`:''}
       <div class="row" style="margin-top:.6rem">
         <button class="btn ghost" id="dlsvg">⬇ SVG blueprint</button>
         <button class="btn ghost" id="reset">↺ Parametri impliciți</button>
         <button class="btn ghost" id="shareBp" title="Imagine 1080×1080 cu schița, pentru WhatsApp și rețele">⇪ Distribuie fișa</button>
         ${(e.actions||[]).map((a,i)=>`<button class="btn" data-act="${i}">${a.l}</button>`).join('')}
       </div>
-      <h4>Rezultate</h4>
-      <div class="out" id="out" aria-live="polite"></div>
+      ${hypoBanner(e)}<h4>Rezultate</h4>
+      <div class="out ${isPhys(e)?'':'hypo'}" id="out" aria-live="polite"></div>
       <div id="checks" class="src" style="margin-top:.5rem"></div>
     </div>
-    <div class="panel notes" style="margin-top:1rem"><h4>Fizica</h4>${e.notes}
+    <div class="panel notes" style="margin-top:1rem"><h4>Fizica</h4><div class="fold">${e.notes}</div><a href="#" class="fold-more src">Citește tot</a>
       <h4>Surse</h4><ul class="src">${e.sources.map(s=>`<li><a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a></li>`).join('')}</ul></div>
     ${renderImpl(e)}
   </div>
-  <div class="panel"><h4>Parametri</h4><div id="params">${e.params.map(q=>`
+  <div><div class="panel"><h4>Parametri</h4><div id="params">${e.params.map(q=>`
     <div class="param"><label for="p_${q.k}">${q.l}</label><span class="val" id="v_${q.k}"></span>
     <input type="range" id="p_${q.k}" min="${q.min}" max="${q.max}" step="${q.step}" value="${q.log?Math.log10(p[q.k]):p[q.k]}" aria-label="${q.l}"></div>`).join('')}</div>
     <p class="src">Glisoarele cu scară largă sunt logaritmice. Rezultatele se recalculează instantaneu din formulele publicate; verifică avertismentele de consistență de sub rezultate.</p>
-  </div>`;
+  </div><div style="margin-top:1rem">${signature(e)}</div></div>`;
   $('#detail').innerHTML=xref($('#detail').innerHTML);
   e.params.forEach(q=>{const inp=$('#p_'+q.k);inp.oninput=()=>{state[e.id][q.k]=q.log?Math.pow(10,parseFloat(inp.value)):parseFloat(inp.value);update();};});
   if(window.__view3d){window.__view3d.alive=false;}
@@ -6026,7 +6072,7 @@ function renderDetail(){
   function update(){
     const p=state[e.id]; const r=e.compute(p);
     e.params.forEach(q=>{const t=fmt(p[q.k])+(q.u?' '+q.u:'');$('#v_'+q.k).textContent=t;const inp=$('#p_'+q.k);if(inp)inp.setAttribute('aria-valuetext',t);});
-    $('#out').innerHTML=xref(r.out.map(o=>`<div class="tile ${o.cls||''}"><div class="k">${o.k}</div><div class="v">${o.v}<small>${o.u||''}</small></div>${o.n?`<div class="n">${o.n}</div>`:''}</div>`).join(''));
+    $('#out').innerHTML=xref(r.out.map(o=>`<div class="tile ${o.cls||''}"><div class="k">${o.k}</div><div class="v">${o.v}<small>${o.u||''}</small></div>${o.n?`<div class="n">${o.n}</div>`:''}</div>`).join('')+realityTile(r));
     const chk=(r.checks||[]).slice();if(isFinite(r.F)&&r.F<0)chk.push('⚠ Împingere negativă: forța e orientată invers (frânare / sens inversat la acești parametri).');if(isFinite(r.dv)&&r.dv>=C)chk.push('ℹ Δv plafonat la c: formula nerelativistă nu mai e valabilă aici.');
     $('#checks').innerHTML=xref(chk.map(c=>`<div>${c}</div>`).join(''));abbrify($('#out'));abbrify($('#checks'));
     $('#bp').innerHTML=e.sketch(p);
@@ -6051,23 +6097,25 @@ const METRICS={ac:['Eficiență α·c (F·c/P)','',true],ve:['Viteză de evacuar
 const CMP_TEXT={status:'Statut',persp:'Perspectivă',cat:'Categorie',cost:'Cost estimat',risk:'Risc principal',munca:'Forță de muncă'};
 const CATN={rad:'radiație',mass:'reacție de masă',both:'radiație + masă',none:'infrastructură / fără împingere proprie'};
 const STCOL={gr:'#49d17d',eng:'#5fd3ff',neg:'#ffb454',spec:'#b48cff',x:'#ff6b6b'};
-const cmp={x:'P',y:'F',sort:'ac',dir:-1,sel:new Set(),q:'',st:'',cat:'',tmin:0,tmax:5,pe:'',cols:new Set(['status','persp','cat','tech','ac','ve','F','P','a','dv'])};
+const cmp={x:'P',y:'F',sort:'ac',dir:-1,sel:new Set(),q:'',st:'',cat:'',tmin:0,tmax:5,pe:'',real:true,cols:new Set(['status','persp','cat','tech','ac','ve','F','P','a','dv'])};
 function cmpRows(){
   return ENGINES.map(e=>({e,m:metrics(e)})).filter(({e,m})=>{
-    if(cmp.st&&e.status!==cmp.st)return false; if(cmp.cat&&e.cat!==cmp.cat)return false; if(cmp.pe&&perspOf(e)!==cmp.pe)return false;
+    if(cmp.real&&!isPhys(e))return false; if(cmp.st&&e.status!==cmp.st)return false; if(cmp.cat&&e.cat!==cmp.cat)return false; if(cmp.pe&&perspOf(e)!==cmp.pe)return false;
     if(isFinite(m.tech)&&(m.tech<cmp.tmin||m.tech>cmp.tmax))return false;
     if(cmp.q&&!(e.name+' '+e.tag).toLowerCase().includes(cmp.q.toLowerCase()))return false; return true;});
 }
 function fmtM(k,v){if(!isFinite(v))return '—';if(k==='tech'||k==='techRec')return 'T'+v;if(k==='dv'&&v>=C)return '≥ 0,99 c (plafonat)';if(k==='ve'||k==='dv')return v>0.01*C?fmt(v/C)+' c':fmt(v/1e3)+' km/s';if(k==='a')return fmt(v)+' m/s² ('+fmt(v/G0)+' g)';if(k==='tprox'||k==='tmars')return fmtT(v);if(k==='kard')return v.toFixed(2);if(k==='gam')return v<1.0001?'≈1':fmt(v);if(k==='nsrc'||k==='npar')return String(v);return fmt(v)+(METRICS[k][1]?' '+METRICS[k][1]:'');}
 function renderCompare(){
-  const el=$('#tab-compare'); const rows=cmpRows();
+  const el=$('#tab-compare'); const rows=cmpRows();setTimeout(()=>{const n=$('#cmpNote');if(n)n.innerHTML=cmp.real?`Se compară doar <b>${rows.length}</b> fișe din fizica stabilită (consistente cu RG sau inginerie extremă). Debifează „doar fizică stabilită” ca să vezi și cele ${ENGINES.length-ENGINES.filter(isPhys).length} de fișe speculative, cu energie negativă, infirmate sau de ficțiune — marcate atunci cu <span style="color:#ffd79a">galben</span>.`:`Se compară <b>${rows.length}</b> fișe, inclusiv cele speculative și de ficțiune; valorile lor sunt <span style="color:#ffd79a">ipotetice</span>. Bifează „doar fizică stabilită” pentru un clasament realist.`;},0);
   const opts=(sel,extra='')=>Object.entries(METRICS).map(([k,v])=>`<option value="${k}" ${k===sel?'selected':''}>${v[0]}</option>`).join('')+extra;
   if(!$('#cmpFilters')){
     el.innerHTML=`<div class="panel">
       <h2>Comparație dinamică a celor ${ENGINES.length} de blueprint-uri</h2>
       <p class="lead">Toate valorile sunt calculate în timp real din parametrii setați în fiecare blueprint. Filtrează după statut, perspectivă, categorie și nivel tehnologic; alege axele graficului; sortează tabelul după oricare dintre cele ${Object.keys(METRICS).length} metrici numerice sau ${Object.keys(CMP_TEXT).length} coloane descriptive (impuls specific, împingere specifică, factor Lorentz, timp până la Proxima, nivel Kardashev…); alege coloanele; exportă CSV; bifează până la 6 motoare pentru comparația față în față cu toate rezultatele lor.</p>
+      <p class="src" id="cmpNote"></p>
       <div class="row" id="cmpFilters" style="margin:.6rem 0">
         <input type="search" id="cq" placeholder="Caută…" aria-label="Caută" style="flex:1;min-width:160px;background:var(--panel);border:1px solid var(--line);border-radius:999px;color:var(--ink);padding:.4rem .9rem">
+        <label class="pill" style="cursor:pointer"><input type="checkbox" id="creal" checked> doar fizică stabilită</label>
         <select id="cst" aria-label="Statut"><option value="">Toate statutele</option>${Object.entries(STATUS).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select>
         <select id="ccat" aria-label="Categorie"><option value="">Toate categoriile</option>${Object.entries(CATN).map(([k,v])=>`<option value="${k}">${v}</option>`).join('')}</select>
         <select id="cpe" aria-label="Perspectivă"><option value="">Toate perspectivele</option>${Object.entries(PERSP).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select>
@@ -6085,8 +6133,8 @@ function renderCompare(){
       <div style="overflow-x:auto"><table class="cmp" id="cmpTable"></table></div>
       <div id="sidebyside"></div>
     </div>`;
-    const re=()=>{cmp.q=$('#cq').value;cmp.st=$('#cst').value;cmp.cat=$('#ccat').value;cmp.pe=$('#cpe').value;cmp.tmin=+$('#ctmin').value;cmp.tmax=+$('#ctmax').value;cmp.x=$('#cx').value;cmp.y=$('#cy').value;cmp.sort=$('#csort').value;renderCompare();};
-    ['cq','cst','ccat','cpe','ctmin','ctmax','cx','cy','csort'].forEach(id=>{$('#'+id).addEventListener(id==='cq'?'input':'change',re);});
+    const re=()=>{cmp.q=$('#cq').value;cmp.real=$('#creal').checked;cmp.st=$('#cst').value;cmp.cat=$('#ccat').value;cmp.pe=$('#cpe').value;if(cmp.real&&(['neg','spec','x'].includes(cmp.st)||['spe','hard','cre'].includes(cmp.pe))){cmp.real=false;$('#creal').checked=false;}cmp.tmin=+$('#ctmin').value;cmp.tmax=+$('#ctmax').value;cmp.x=$('#cx').value;cmp.y=$('#cy').value;cmp.sort=$('#csort').value;renderCompare();};
+    ['cq','creal','cst','ccat','cpe','ctmin','ctmax','cx','cy','csort'].forEach(id=>{$('#'+id).addEventListener(id==='cq'?'input':'change',re);});
     document.querySelectorAll('#ccols input[data-col]').forEach(cb=>cb.onchange=()=>{if(cb.checked)cmp.cols.add(cb.dataset.col);else cmp.cols.delete(cb.dataset.col);renderCompare();});
     $('#callcols').onclick=()=>{cmp.cols=new Set([...Object.keys(METRICS),...Object.keys(CMP_TEXT)]);document.querySelectorAll('#ccols input[data-col]').forEach(cb=>cb.checked=true);renderCompare();};$('#cfewcols').onclick=()=>{cmp.cols=new Set(['status','persp','cat','tech','ac','ve','F','P','a','dv']);document.querySelectorAll('#ccols input[data-col]').forEach(cb=>cb.checked=cmp.cols.has(cb.dataset.col));renderCompare();};
     $('#ccsv').onclick=()=>{const rows=cmpRows();const keys=[...Object.keys(METRICS),...Object.keys(CMP_TEXT)];const head=['#','Motor',...keys.map(k=>METRICS[k]?METRICS[k][0]+(METRICS[k][1]?' ['+METRICS[k][1]+']':''):CMP_TEXT[k])];const lines=[head.join(';')].concat(rows.map(({e,m})=>[ENGINES.indexOf(e)+1,'"'+e.name.replace(/"/g,'""')+'"',...keys.map(k=>METRICS[k]?(isFinite(m[k])?Number(m[k]).toPrecision(6):''):'"'+String(cmpText(e,k)).replace(/<[^>]+>/g,'').replace(/"/g,'""')+'"')].join(';')));dlFile(new Blob(['\ufeff'+lines.join('\n')],{type:'text/csv;charset=utf-8'}),'RECUL-comparatie.csv');};
@@ -6226,6 +6274,154 @@ $('#chk').onclick=async()=>{$('#chkres').textContent='…';try{const urls=[];if(
 $('#ladder').innerHTML=Object.values(TECH).map(t=>`<div><b>${t[0]}</b> — ${t[1]}</div>`).join('');
 initState(); renderCards(); abbrify($('#tab-about'));
 if('serviceWorker' in navigator&&/^https?:/.test(location.protocol)){navigator.serviceWorker.register('../sw.js',{scope:'../'}).then(reg=>{reg.addEventListener('updatefound',()=>{const w=reg.installing;w&&w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller){const c=$('#chkres');if(c)c.textContent='O versiune nouă e descărcată — reîncarcă pagina.';}});});}).catch(()=>{});}
+/* ===== v9 ===== */
+/* ===================== RECUL 9.0 — unicitate, tur, realitate, densitate, EN ===================== */
+/* --- Constante „realitate”: consumul mondial de energie primară (~620 EJ/an, IEA 2024) --- */
+var WORLD_P=1.96e13;        // W, putere medie
+var WORLD_E_YR=WORLD_P*YR;  // J/an
+var SUN_P=3.828e26;         // W
+var US_HOME_P=1.2e3;        // W, o locuință medie
+var FALCON9_F=7.6e6;        // N, Falcon 9 la nivelul mării
+var CAR_P=1e5;              // W, o mașină de 100 kW
+function realityText(P){
+  if(!isFinite(P)||P<=0)return null;
+  const r=P/WORLD_P;
+  if(r>=1e13)return `${fmt(P/SUN_P)} × puterea Soarelui`;
+  if(r>=1)return `${fmt(r)} × tot consumul mondial de energie primară (${fmt(WORLD_P)} W)`;
+  if(r>=1e-3)return `${fmt(r*100)} % din consumul mondial de energie primară`;
+  if(P>=1e6)return `${fmt(P/CAR_P)} mașini de 100 kW · ${fmt(r*1e6)} ppm din consumul mondial`;
+  if(P>=1e3)return `${fmt(P/US_HOME_P)} locuințe · ${fmt(P/CAR_P)} mașini`;
+  return `${fmt(P)} W — sub o locuință (1,2 kW)`;
+}
+function realityTile(r){
+  const t=realityText(r.P);if(!t)return '';
+  const f=isFinite(r.F)&&r.F>0?` · împingere = ${fmt(r.F/FALCON9_F)} × Falcon 9`:'';
+  return `<div class="tile reality"><div class="k">Față de realitate</div><div class="v" style="font-size:1rem">${t}</div><div class="n">Puterea cerută de acest motor la parametrii actuali${f}. Consum mondial 2024 ≈ 620 EJ/an.</div></div>`;
+}
+/* metrica suplimentară în Comparație */
+METRICS.wp=['Putere / consumul mondial','×',true];
+METRICS.ff9=['Împingere / Falcon 9','×',true];
+{const _m=metrics;metrics=function(e){const m=_m(e);m.wp=isFinite(m.P)&&m.P>0?m.P/WORLD_P:NaN;m.ff9=isFinite(m.F)&&m.F>0?m.F/FALCON9_F:NaN;return m;};}
+
+/* --- Amprenta fișei: paragraf unic, derivat din poziția fișei în catalog și în seria ei --- */
+var SERIES_NAMES={iso:'velele radioizotopice',fus:'reacțiile de fuziune',fis:'motoarele cu fisiune',ep:'propulsia electrică',chem:'propulsia chimică',sail:'velele la alte stele',assist:'asistențele gravitaționale',ob:'manevrele Oberth',elev:'ascensoarele spațiale',md:'pistele electromagnetice',dyson:'structurile Dyson',beam:'propulsia cu fascicul',to:'misiunile',isru:'exploatarea resurselor locale',entry:'intrările atmosferice',col:'coloniile',part:'particulele',nd:'fizica în n dimensiuni',es:'cadrul Ecoul Stringurilor',cd:'dimensiunile compacte',wh:'găurile de vierme',warp:'bulele warp',mbh:'micro-găurile negre',fl:'zborurile la destinație'};
+var _ranks=null;
+function buildRanks(){
+  if(_ranks)return _ranks;
+  const all=ENGINES.map(e=>({e,m:metrics(e)}));
+  const key=k=>all.filter(x=>isFinite(x.m[k])&&x.m[k]>0).sort((a,b)=>b.m[k]-a.m[k]).map(x=>x.e.id);
+  _ranks={P:key('P'),F:key('F'),ve:key('ve'),ac:key('ac'),a:key('a'),tprox:all.filter(x=>isFinite(x.m.tprox)).sort((a,b)=>a.m.tprox-b.m.tprox).map(x=>x.e.id),real:all.filter(x=>x.e.status==='gr'||x.e.status==='eng')};
+  return _ranks;
+}
+function seriesOf(e){const pre=e.id.split('_')[0];const n=ENGINES.filter(x=>x.id.split('_')[0]===pre).length;return n>=3?pre:null;}
+function ordinal(i,n){return `a ${i}-a din ${n}`;}
+function nearestReal(e,m){
+  const R=buildRanks().real.filter(x=>x.e.id!==e.id&&isFinite(x.m.P)&&isFinite(x.m.ve)&&x.m.P>0&&x.m.ve>0);
+  if(!isFinite(m.P)||!isFinite(m.ve)||m.P<=0||m.ve<=0||!R.length)return null;
+  let best=null,bd=1e9;for(const x of R){const d=Math.abs(Math.log10(x.m.P/m.P))+Math.abs(Math.log10(x.m.ve/m.ve));if(d<bd){bd=d;best=x;}}
+  return best&&bd<3?best.e:null;
+}
+function signature(e){
+  const m=metrics(e);const R=buildRanks();const N=ENGINES.length;const out=[];
+  const pos=(k,label,better='mai mare')=>{const i=R[k].indexOf(e.id);if(i<0)return;const pct=Math.round(100*(1-i/R[k].length));out.push(`<li>${label}: <b>locul ${i+1}</b> din ${R[k].length} de fișe cu valoare definită (${better} decât ${pct} %).</li>`);};
+  if(e.cat!=='none'){pos('P','După putere');pos('ve','După viteza de evacuare');if(isFinite(m.ac))pos('ac','După eficiența α·c');pos('tprox','După timpul până la Proxima','mai rapid');}else if(isFinite(m.P))pos('P','După puterea implicată');
+  const s=seriesOf(e);
+  if(s){const S=ENGINES.filter(x=>x.id.split('_')[0]===s);const k=e.cat!=='none'&&S.every(x=>isFinite(metrics(x).ve))?'ve':(S.every(x=>isFinite(metrics(x).P))?'P':null);
+    if(k){const sorted=S.map(x=>({x,v:metrics(x)[k]})).sort((a,b)=>b.v-a.v);const i=sorted.findIndex(o=>o.x.id===e.id);const lo=sorted[sorted.length-1],hi=sorted[0];
+      out.push(`<li>În seria <b>${SERIES_NAMES[s]||s}</b> (${S.length} fișe) este ${ordinal(i+1,S.length)} după ${k==='ve'?'viteza de evacuare':'putere'}; extremele seriei: [[${hi.x.id}]] și [[${lo.x.id}]].</li>`);}
+    else out.push(`<li>Face parte din seria <b>${SERIES_NAMES[s]||s}</b> (${S.length} fișe înrudite).</li>`);}
+  const nr=nearestReal(e,m);if(nr&&(e.status!=='gr'&&e.status!=='eng'))out.push(`<li>Cel mai apropiat motor din fizica stabilită, ca putere și viteză de evacuare: [[${nr.id}]].</li>`);
+  else if(nr)out.push(`<li>Vecinul cel mai apropiat în planul putere–viteză de evacuare: [[${nr.id}]].</li>`);
+  const rt=realityText(m.P);if(rt)out.push(`<li>Puterea cerută: ${rt}.</li>`);
+  if(isFinite(m.tmars)&&m.tmars>0)out.push(`<li>Pământ–Marte la Δv caracteristic: ${fmtT(m.tmars)}${isFinite(m.tprox)?`; Proxima: ${fmtT(m.tprox)}`:''}.</li>`);
+  const pe=perspOf(e);const warn={spe:'Valorile de mai sus sunt consecințe ale unei ipoteze neconfirmate, nu măsurători.',hard:'Fișă de ficțiune hard: numerele sunt consistente intern, dar nu descriu un dispozitiv realizabil.',cre:'Fișă istorică sau infirmată: valorile arată ce ar fi fost, nu ce este.'}[pe];
+  if(warn)out.push(`<li class="p-${pe}">${warn}</li>`);
+  return out.length?`<div class="panel sig"><h4>Amprenta fișei</h4><ul>${out.join('')}</ul><p class="src">Calculate acum, din parametrii curenți, prin comparație cu toate celelalte ${N-1} fișe — de aceea nu există două amprente identice.</p></div>`:'';
+}
+
+/* --- Banner „valori ipotetice” + separare ficțiune --- */
+function hypoBanner(e){
+  const pe=perspOf(e);
+  if(e.id.startsWith('es_'))return `<div class="hypo-banner p-hard">Fișă din cadrul romanului <em>Ecoul Stringurilor</em> (Alexio, TORNADA 2025) — <b>ficțiune hard</b>: construcție literară consistentă cu fizica, nu rezultat științific. Justificările pe patru planuri sunt în secțiunea „Fizica”.</div>`;
+  if(e.status==='neg')return `<div class="hypo-banner p-spe"><b>Valori ipotetice.</b> Cer energie negativă macroscopică, pe care nicio teorie confirmată nu o permite la această scară. Numerele arată <em>cât</em> ar trebui, nu <em>că</em> se poate.</div>`;
+  if(e.status==='spec'||pe==='spe')return `<div class="hypo-banner p-spe"><b>Valori speculative.</b> Formulele sunt corecte în cadrul ipotezei; ipoteza însăși nu e confirmată experimental.</div>`;
+  if(e.status==='x'||pe==='cre')return `<div class="hypo-banner p-cre"><b>Infirmat sau istoric.</b> Valorile sunt cele pretinse sau cele din epocă; vezi în „Fizica” de ce nu funcționează.</div>`;
+  return '';
+}
+
+/* --- Tur ghidat: 8 opriri, ~10 minute --- */
+var TOUR=[
+ ['aeolipile','1 · Începutul: aburul lui Heron','Prima mașină care s-a învârtit singură, în Alexandria secolului I. Recul pur: gazul iese, sfera se rotește. Tot ce urmează în atlas e aceeași idee, cu alt fluid.','Trage glisorul de presiune și privește cum cresc împingerea și viteza de evacuare împreună.'],
+ ['rs25','2 · Chimia la limită: RS-25','Cel mai eficient motor chimic zburat: hidrogen și oxigen, 452 s impuls specific. Aici se termină ce poate face o reacție chimică — plafonul e dat de energia legăturilor, nu de inginerie.','Compară puterea (GW) cu consumul mondial în „Față de realitate”.'],
+ ['ntr','3 · Nuclearul: NERVA','Încălzești hidrogenul cu un reactor în loc să-l arzi: de două ori impulsul specific chimic. Testat la sol în anii ’60, niciodată zburat. Primul salt de la T0 la T1.','Observă cum crește Isp cu temperatura — și cât de repede se topește reactorul.'],
+ ['orion','4 · Bombe ca propulsie: Orion','Explozii nucleare în spatele unei plăci de împingere. Fizica funcționează; tratatul din 1963 a oprit-o. Puterea medie a exploziilor: o cincime din consumul energetic al omenirii — pentru o singură navă.','Vezi „Față de realitate” sub rezultate; apoi mărește numărul de impulsuri.'],
+ ['lightsail','5 · Fără combustibil la bord: Breakthrough Starshot','O velă de un gram împinsă de un laser de 100 GW de pe Pământ: 20 % din c în câteva minute. Totul e fizică stabilită; totul e inginerie extremă.','Mărește puterea laserului și urmărește timpul până la Proxima.'],
+ ['dmengine','6 · La limita fizicii cunoscute: antimateria și dincolo','Reacția cu energie maximă pe kilogram. De aici încolo nu mai lipsesc formulele, ci sursa de energie — și începe zona „speculativ”.','Rețineți banner-ul galben: de aici înainte valorile sunt condiționate de ipoteze.'],
+ ['superkick','7 · Motorul gravitațional al lui Fell (2026)','Două mase pe orbită, cu spini opuși: interferența radiației gravitaționale dă o împingere netă. Consistent cu relativitatea generală — și cu nevoia de 10⁴² W. Punctul de plecare al acestui atlas.','Schimbă masa și raza orbitală: eficiența α·c rămâne fixă, puterea explodează.'],
+ ['wh_10000km','8 · Energie negativă: gaura de vierme','Ce ar trebui ca spațiul să se scurteze: materie exotică de ordinul unei mase solare negative. Relativitatea permite geometria; fizica cuantică nu a arătat încă materialul.','Final: deschide Comparația cu filtrul „doar fizică stabilită” bifat și apoi debifează-l — vezi cât din atlas e vis.'],
+];
+var tourI=-1;
+function tourStart(i=0){tourI=i;tourShow();}
+function tourShow(){
+  const st=TOUR[tourI];if(!st){tourEnd();return;}
+  const e=ENGINES.find(x=>x.id===st[0]);if(!e){tourI++;tourShow();return;}
+  openDetail(e.id);
+  let el=$('#tour');if(!el){el=document.createElement('div');el.id='tour';el.className='tour';document.body.appendChild(el);}
+  el.innerHTML=`<div class="tour-in"><div class="tour-h"><b>${st[1]}</b><span class="src">Tur ghidat · ${tourI+1}/${TOUR.length} · ~${Math.max(1,(TOUR.length-tourI)*75/60|0)} min rămase</span></div><p>${st[2]}</p><p class="src">▸ ${st[3]}</p><div class="row"><button class="btn ghost" id="tourPrev" ${tourI===0?'disabled':''}>← Înapoi</button><button class="btn" id="tourNext">${tourI===TOUR.length-1?'Încheie turul':'Următoarea oprire →'}</button><button class="btn ghost" id="tourX" aria-label="Închide turul">✕</button></div></div>`;
+  $('#tourPrev').onclick=()=>{tourI--;tourShow();};$('#tourNext').onclick=()=>{tourI++;tourShow();};$('#tourX').onclick=tourEnd;
+  try{localStorage.setItem('recul.tour','1');}catch(err){}
+}
+function tourEnd(){tourI=-1;const el=$('#tour');if(el)el.remove();}
+
+/* --- Mod „Esențial” (citire compactă) și filtrul „Doar fizică” --- */
+var ONLYPHYS=false;
+function isPhys(e){return (e.status==='gr'||e.status==='eng')&&!e.id.startsWith('es_');}
+function applyView(){const v=localStorage.getItem('recul.view')||'full';document.body.dataset.view=v;const b=$('#viewBtn');if(b){b.textContent=v==='min'?'Esențial':'Complet';b.title=v==='min'?'Mod esențial: notele lungi sunt pliate; apasă pentru modul complet':'Mod complet; apasă pentru modul esențial (text pliat)';}}
+function toggleView(){const v=(localStorage.getItem('recul.view')||'full')==='min'?'full':'min';try{localStorage.setItem('recul.view',v);}catch(e){}applyView();}
+document.addEventListener('click',ev=>{const b=ev.target.closest('.fold-more');if(b){const f=b.previousElementSibling;f.classList.toggle('open');b.textContent=f.classList.contains('open')?'Restrânge':'Citește tot';ev.preventDefault();}});
+
+/* --- Interfață RO/EN (doar cromul; conținutul fișelor rămâne în română) --- */
+var I18N={
+ 'Atlas':'Atlas','Comparație':'Compare','Călătorie':'Journey','Sandbox':'Sandbox','Scară':'Scale','Dimensiuni':'Dimensions','Arbore':'Tech tree','Expansiune':'Expansion','Cursă':'Race','Vizual':'Visual','Univers':'Universe','Glosar':'Glossary','Despre':'About',
+ 'Explorează':'Explore','Simulează':'Simulate','Înțelege':'Understand',
+ 'Toate statutele':'All statuses','Consistent cu relativitatea generală':'Consistent with general relativity','Inginerie extremă (fizică cunoscută)':'Extreme engineering (known physics)','Necesită energie negativă':'Requires negative energy','Speculativ':'Speculative','Infirmat experimental':'Experimentally refuted',
+ 'Orice nivel tehnologic':'Any tech level','Orice perspectivă':'Any perspective','Științific':'Scientific','Prospectiv':'Prospective','Speculativ științific':'Scientific speculation','Ficțiune hard':'Hard fiction','Creativ / istoric':'Creative / historical',
+ 'Consistent cu RG':'Consistent with GR','Inginerie extremă':'Extreme engineering','Energie negativă':'Negative energy',
+ '← Înapoi la atlas':'← Back to atlas','Rezultate':'Results','Fizica':'Physics','Surse':'Sources','Parametri':'Parameters','Implementare':'Implementation','Implementare modelată':'Modelled implementation','Faze de realizare':'Build phases','Materiale și componente':'Materials and components','Cost estimat':'Estimated cost','Forță de muncă: oameni și agenți AI':'Workforce: humans and AI agents','Riscuri principale':'Main risks','Amprenta fișei':'Fingerprint of this entry','Față de realitate':'Versus reality','Schiță 3D animată':'Animated 3D sketch','Model 3D animat':'Animated 3D sketch',
+ '⬇ SVG blueprint':'⬇ SVG blueprint','↺ Parametri impliciți':'↺ Default parameters','⇪ Distribuie fișa':'⇪ Share this entry','Citește tot':'Read all','Restrânge':'Collapse',
+ 'Doar fizică':'Physics only','Tur de 10 minute':'10-minute tour','Esențial':'Essential','Complet':'Full','Următoarea oprire →':'Next stop →','← Înapoi':'← Back','Încheie turul':'Finish tour',
+ 'Caută motor, principiu, autor…':'Search engine, principle, author…','Caută…':'Search…','Toate categoriile':'All categories','Toate perspectivele':'All perspectives',
+ 'Eficiență α·c (F·c/P)':'Efficiency α·c (F·c/P)','Viteză de evacuare':'Exhaust velocity','Impuls specific':'Specific impulse','Împingere':'Thrust','Putere':'Power','Împingere specifică (F/P)':'Specific thrust (F/P)','Accelerație':'Acceleration','Δv caracteristic (plafonat la c)':'Characteristic Δv (capped at c)','Factor Lorentz la Δv':'Lorentz factor at Δv','Energie cinetică a evacuării':'Exhaust kinetic energy','Timp până la Proxima (4,24 al) la Δv':'Time to Proxima (4.24 ly) at Δv','Timp Pământ–Marte (0,5 UA) la Δv':'Earth–Mars time (0.5 AU) at Δv','Nivel Kardashev al puterii':'Kardashev level of power','Nivel tehnologic minim':'Minimum tech level','Nivel tehnologic recomandat':'Recommended tech level','Surse citate':'Sources cited','Parametri reglabili':'Adjustable parameters','Putere / consumul mondial':'Power / world consumption','Împingere / Falcon 9':'Thrust / Falcon 9',
+ 'Statut':'Status','Perspectivă':'Perspective','Categorie':'Category','Risc principal':'Main risk','Forță de muncă':'Workforce',
+ 'doar fizică stabilită':'established physics only','Arborele tehnologic':'Technology tree','Comparație dinamică':'Dynamic comparison','Glosar de acronime':'Acronym glossary',
+ 'Temă':'Theme','Contrast ridicat':'High contrast','Animații':'Animations','Mărimea textului':'Text size','Accesibilitate':'Accessibility','Limbă':'Language',
+};
+function applyLang(){
+  const L=localStorage.getItem('recul.lang')||'ro';document.documentElement.lang=L==='en'?'en':'ro';const b=$('#langBtn');if(b)b.textContent=L==='en'?'RO':'EN';
+  if(L!=='en'){document.querySelectorAll('[data-ro]').forEach(n=>{n.textContent=n.dataset.ro;});document.querySelectorAll('[data-ro-ph]').forEach(n=>{n.placeholder=n.dataset.roPh;});const note=$('#langNote');if(note)note.remove();return;}
+  const sel='nav.tabs button,.tgrp,option,h2,h4,label,.btn,.pill,th,.tile .k,legend,summary,#count';
+  document.querySelectorAll(sel).forEach(n=>{if(n.children.length&&!n.matches('option')){const tn=n.firstChild&&n.firstChild.nodeType===3?n.firstChild:null;const full=(n.dataset.ro||n.textContent).trim();if(I18N[full]){if(!n.dataset.ro)n.dataset.ro=full;n.textContent=I18N[full];return;}if(tn){const t=(tn.__ro||tn.textContent).trim();const tr=I18N[t];if(tr){tn.__ro=t;tn.textContent=tr+' ';}}return;}const t=(n.dataset.ro||n.textContent).trim();const tr=I18N[t];if(tr){if(!n.dataset.ro)n.dataset.ro=t;n.textContent=tr;}});
+  document.querySelectorAll('input[placeholder]').forEach(n=>{const t=n.dataset.roPh||n.placeholder;const tr=I18N[t];if(tr){if(!n.dataset.roPh)n.dataset.roPh=t;n.placeholder=tr;}});
+  if(!$('#langNote')&&$('#tab-detail')){const d=document.createElement('p');d.id='langNote';d.className='src';d.style.margin='.4rem 0';d.textContent='Interface in English; the 2 048 entries themselves are written in Romanian.';$('#tab-detail').insertBefore(d,$('#detail'));}
+}
+function toggleLang(){const L=(localStorage.getItem('recul.lang')||'ro')==='en'?'ro':'en';try{localStorage.setItem('recul.lang',L);}catch(e){}applyLang();}
+var _langTO=null;new MutationObserver(()=>{if((localStorage.getItem('recul.lang')||'ro')!=='en')return;clearTimeout(_langTO);_langTO=setTimeout(applyLang,60);}).observe(document.querySelector('main'),{childList:true,subtree:true});
+
+/* --- Montare: butoane în header, grupuri de file, prim-ajutor pentru primul utilizator --- */
+(function mountV9(){
+  const nav=document.querySelector('nav.tabs');
+  const groups=[['Explorează',['atlas','compare','glossary']],['Simulează',['journey','race','sandbox','expand']],['Înțelege',['scale','visual','dims','uo','tree']],['',['about']]];
+  const btns={};nav.querySelectorAll('button').forEach(b=>btns[b.dataset.tab]=b);nav.innerHTML='';
+  groups.forEach(([g,ids])=>{if(g){const s=document.createElement('span');s.className='tgrp';s.textContent=g;nav.appendChild(s);}ids.forEach(id=>{if(btns[id])nav.appendChild(btns[id]);});});
+  const tb=document.querySelector('#tab-atlas .toolbar');
+  if(tb){const w=document.createElement('span');w.className='row';w.style.gap='.4rem';w.innerHTML=`<button class="btn ghost" id="physBtn" aria-pressed="false" title="Ascunde fișele speculative, cu energie negativă, infirmate și de ficțiune">Doar fizică</button><button class="btn" id="tourBtn" title="Opt opriri, de la Heron la Fell">▶ Tur de 10 minute</button>`;tb.appendChild(w);
+    $('#physBtn').onclick=()=>{ONLYPHYS=!ONLYPHYS;$('#physBtn').setAttribute('aria-pressed',String(ONLYPHYS));$('#physBtn').classList.toggle('on',ONLYPHYS);renderCards();};$('#tourBtn').onclick=()=>tourStart(0);}
+  const hdr=document.querySelector('header .row')||document.querySelector('header');
+  const bar=document.createElement('span');bar.className='row hdr-tools';bar.innerHTML=`<button class="btn ghost sm" id="viewBtn"></button><button class="btn ghost sm" id="langBtn" title="Interfață în engleză / română">EN</button>`;const navEl=document.querySelector('nav.tabs');navEl.parentNode.insertBefore(bar,navEl);
+  $('#viewBtn').onclick=toggleView;$('#langBtn').onclick=toggleLang;applyView();applyLang();
+  try{if(!localStorage.getItem('recul.tour')&&!location.hash){const h=document.createElement('div');h.className='hint';h.innerHTML=`<b>Prima dată aici?</b> Atlasul are ${ENGINES.length} de fișe. Un tur de 10 minute, de la aburul lui Heron la motorul gravitațional al lui Fell, le pune în ordine. <button class="btn sm" id="hintTour">▶ Pornește turul</button> <button class="btn ghost sm" id="hintX">Mai târziu</button>`;$('#tab-atlas').insertBefore(h,$('#tab-atlas .toolbar'));$('#hintTour').onclick=()=>{h.remove();tourStart(0);};$('#hintX').onclick=()=>{h.remove();try{localStorage.setItem('recul.tour','skip');}catch(e){}};}}catch(e){}
+})();
+
 if(location.hash&&ENGINES.some(e=>e.id===location.hash.slice(1)))openDetail(location.hash.slice(1));else if(location.hash&&TABS.includes(location.hash.slice(1)))showTab(location.hash.slice(1));
 </script>
 </body>

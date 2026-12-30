@@ -4,7 +4,7 @@
 
 **Un atlas de planos de motores de propulsión teóricos, en un solo archivo HTML.**
 
-Versión: 8.0.2 · Última actualización: 30 de diciembre de 2026 · Estado: estable (interfaz en rumano)
+Versión: 9.0.0 · Última actualización: 30 de diciembre de 2026 · Estado: estable (interfaz en rumano)
 
 ![RECUL](assets/shots/atlas.jpg)
 
@@ -20,7 +20,7 @@ RECUL reúne **2 048 fichas interactivas** de motores de propulsión — reales,
 ## Qué contiene
 
 - **Atlas** — 2 048 fichas: cohetes químicos y nucleares, propulsión eléctrica, velas solares/láser/magnéticas, fusión, antimateria, agujeros negros, motores estelares, Kardashev I–V; física subatómica (138 isótopos, 26 reacciones de fusión, 48 partículas); teorías de dimensiones extra; el marco dimensional de la novela *Ecoul Stringurilor*.
-- **Comparación** — 17 métricas, filtros, gráfico, ranking, tabla configurable, exportación CSV.
+- **Comparación** — 19 métricas, filtros, gráfico, ranking, tabla configurable, exportación CSV.
 - **Viaje** — viajes relativistas a 4 100+ destinos, desde la longitud de Planck hasta el horizonte cósmico.
 - **Sandbox**, **Escala**, **Dimensiones**, **Carrera**, **Visual**, **Universo**.
 - **Árbol** — árbol tecnológico con 9 eras y 74 nodos, relato hard-SF, demostración, tiempo físico mínimo, eventos.

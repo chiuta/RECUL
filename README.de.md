@@ -4,7 +4,7 @@
 
 **Ein Atlas von Bauplänen theoretischer Antriebe, in einer einzigen HTML-Datei.**
 
-Version: 8.0.2 · Letzte Aktualisierung: 30. Dezember 2026 · Status: stabil (Oberfläche auf Rumänisch)
+Version: 9.0.0 · Letzte Aktualisierung: 30. Dezember 2026 · Status: stabil (Oberfläche auf Rumänisch)
 
 ![RECUL](assets/shots/atlas.jpg)
 
