@@ -340,7 +340,8 @@ select{max-width:min(100%,460px)}
 </div>
 <div class="fab fab-left" id="share">
   <button id="shareT" title="Distribuie" aria-label="Distribuie">⇪</button>
-  <button class="more" data-s="wa" title="WhatsApp" aria-label="Distribuie pe WhatsApp" style="color:#25D366;font-weight:800">W</button>
+  <button class="more" data-s="wa" title="WhatsApp (cu imagine)" aria-label="Distribuie pe WhatsApp, cu imagine" style="color:#25D366;font-weight:800">W</button>
+  <button class="more" data-s="img" title="Imagine de distribuit (1080×1080)" aria-label="Creează imagine de distribuit">🖼</button>
   <button class="more" data-s="x" title="X" aria-label="Distribuie pe X">𝕏</button>
   <button class="more" data-s="fb" title="Facebook" aria-label="Distribuie pe Facebook">f</button>
   <button class="more" data-s="masto" title="Mastodon" aria-label="Distribuie pe Mastodon">m</button>
@@ -5997,6 +5998,7 @@ function renderDetail(){
       <div class="row" style="margin-top:.6rem">
         <button class="btn ghost" id="dlsvg">⬇ SVG blueprint</button>
         <button class="btn ghost" id="reset">↺ Parametri impliciți</button>
+        <button class="btn ghost" id="shareBp" title="Imagine 1080×1080 cu schița, pentru WhatsApp și rețele">⇪ Distribuie fișa</button>
         ${(e.actions||[]).map((a,i)=>`<button class="btn" data-act="${i}">${a.l}</button>`).join('')}
       </div>
       <h4>Rezultate</h4>
@@ -6017,6 +6019,7 @@ function renderDetail(){
   if(window.__view3d){window.__view3d.alive=false;}
   if(SCENES[e.id]){const cv=$('#c3d');const w=cv.parentElement.clientWidth||600;const dpr=Math.min(2,devicePixelRatio||1);cv.width=w*dpr;cv.height=Math.round(w*0.6)*dpr;cv.style.height=Math.round(w*0.6)+'px';window.__view3d=new View3D(cv,t=>SCENES[e.id](state[e.id],t));}
   $('#reset').onclick=()=>{e.params.forEach(q=>state[e.id][q.k]=q.log?Math.pow(10,q.v):q.v);renderDetail();};
+  $('#shareBp').onclick=()=>shareCard('img');
   $('#dlsvg').onclick=()=>{const svg=$('#bp').innerHTML;dlFile(new Blob([svg],{type:'image/svg+xml'}),'RECUL-'+idx+'-'+e.id+'.svg');};
   (e.actions||[]).forEach((a,i)=>{$(`[data-act="${i}"]`).onclick=()=>{a.fn(state[e.id],(k,v)=>{state[e.id][k]=v;});renderDetail();};});
   update();
@@ -6149,6 +6152,38 @@ const XREF_F={sailAtStar:'st_sun',dysonAt:'dy_sun',assistAt:'bd_jupiter',oberthA
 function xref(h){return String(h).replace(/\[\[([\p{L}0-9_]+)\]\]/gu,(m,id0)=>{const id=XREF_F[id0]||id0;const e=ENGINES.find(x=>x.id===id);const T={race:['Cursă','race'],uo:['Univers','uo'],tree:['Arbore','tree'],expand:['Expansiune','expand'],journey:['Călătorie','journey'],sb_mercur:['scenariul Mercur din Sandbox','sandbox'],exo_sol:['locurile exotice din Călătorie','journey']};const A={voiajor:'VOIAJOR',brazda:'BRAZDA',uranus_he3:'mineritul giganților',tabby:'steaua lui Tabby',wr104:'WR 104','roiul_glonț':'roiul Glonț','epoca_întunecată':'epoca întunecată',dmengine:'motorul cu materie întunecată'};if(e)return `<a href="#" class="xref" data-x="${id}" title="${e.name.replace(/"/g,'&quot;')}">${e.name.split(' (')[0].split(' — ')[0]}</a>`;if(T[id])return `<a href="#" class="xref" data-tab="${T[id][1]}">${T[id][0]}</a>`;return A[id]||id.replace(/_/g,' ');});}
 document.addEventListener('click',ev=>{const a=ev.target.closest&&ev.target.closest('a.xref');if(a){ev.preventDefault();if(a.dataset.tab)showTab(a.dataset.tab);else openDetail(a.dataset.x);}});
 async function dlFile(blob,name){try{if(window.claude&&typeof window.claude.use==='function'){const d=await window.claude.use('downloads');if(d&&d.save){await d.save({filename:name,data:blob});return;}}}catch(e){}try{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},2000);}catch(e){}}
+
+/* ===== Share card: imagine 1080×1080 cu schița blueprint-ului curent (sau a atlasului), pentru WhatsApp & co. ===== */
+const BP_CSS='text{font-family:ui-monospace,Menlo,Consolas,monospace;fill:#bfe9ff;font-size:9px}.bp-grid{stroke:rgba(95,211,255,.12);stroke-width:1}.lbl{fill:#ffd79a;font-size:8.5px}.ttl{fill:#5fd3ff;font-size:9.5px;font-weight:700;letter-spacing:.08em}.dim{stroke:#ffd79a;stroke-width:.7;fill:none}.stroke{stroke:#9fe3ff;fill:none;stroke-width:1.2}.mass{fill:#1a3a6a;stroke:#9fe3ff;stroke-width:1.2}.glow{filter:drop-shadow(0 0 4px rgba(95,211,255,.8))}';
+function svgToImage(svg){return new Promise((res,rej)=>{let s=svg.replace(/style="animation:[^"]*"/g,'').replace(/<style>[\s\S]*?<\/style>/g,'');if(!/xmlns=/.test(s))s=s.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"');s=s.replace(/<svg([^>]*)>/,'<svg$1><style>'+BP_CSS+'</style>');const b=new Blob([s],{type:'image/svg+xml;charset=utf-8'});const u=URL.createObjectURL(b);const im=new Image();im.onload=()=>{URL.revokeObjectURL(u);res(im);};im.onerror=e=>{URL.revokeObjectURL(u);rej(e);};im.src=u;});}
+function roundRect(g,x,y,w,h,r){g.beginPath();g.moveTo(x+r,y);g.arcTo(x+w,y,x+w,y+h,r);g.arcTo(x+w,y+h,x,y+h,r);g.arcTo(x,y+h,x,y,r);g.arcTo(x,y,x+w,y,r);g.closePath();}
+function wrapText(g,text,x,y,maxW,lh,maxLines=3){const words=String(text).split(/\s+/);let line='',n=0;for(const w of words){const t=line?line+' '+w:w;if(g.measureText(t).width>maxW&&line){g.fillText(line,x,y);y+=lh;n++;line=w;if(n>=maxLines-1){/* ultima linie cu … */}}else line=t;if(n>=maxLines)break;}if(line&&n<maxLines){let l=line;while(g.measureText(l+(n===maxLines-1&&words.length>0?'…':'')).width>maxW&&l.length>3)l=l.slice(0,-2);g.fillText(l,x,y);y+=lh;}return y;}
+async function makeShareCard(e){const S=1080;const cv=document.createElement('canvas');cv.width=S;cv.height=S;const g=cv.getContext('2d');
+  const bg=g.createLinearGradient(0,0,S,S);bg.addColorStop(0,'#101a3a');bg.addColorStop(.55,'#0b1020');bg.addColorStop(1,'#1a1030');g.fillStyle=bg;g.fillRect(0,0,S,S);
+  let seed=7;const rnd=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296;};for(let i=0;i<260;i++){const x=rnd()*S,y=rnd()*S,r=rnd()<.8?1:1.8;g.fillStyle=`rgba(255,255,255,${.25+rnd()*.5})`;g.beginPath();g.arc(x,y,r,0,2*PI);g.fill();}
+  const grad=g.createLinearGradient(70,0,560,0);grad.addColorStop(0,'#5fd3ff');grad.addColorStop(.5,'#b48cff');grad.addColorStop(1,'#ffb454');
+  g.fillStyle=grad;g.font='800 118px Inter, system-ui, sans-serif';g.fillText('RECUL',70,170);
+  g.fillStyle='#a9b4d6';g.font='500 30px Inter, system-ui, sans-serif';g.fillText('Atlas de blueprints pentru motoare teoretice · 2 048 de fișe',72,215);
+  const idx=e?String(ENGINES.indexOf(e)+1).padStart(4,'0'):'';
+  g.fillStyle='#e8ecf8';g.font='700 46px Inter, system-ui, sans-serif';let y=wrapText(g,e?`#${idx} · ${e.name.split(' (')[0]}`:'2 048 de motoare reale, speculative și imaginate',72,290,936,54,2);
+  if(e){const chips=[STATUS[e.status][0],PERSP[perspOf(e)][0],IMPL[e.id]?IMPL[e.id].nivel[0].split(' ')[0]:''].filter(Boolean);let x=72;g.font='700 24px Inter, system-ui, sans-serif';chips.forEach((c,i)=>{const w=g.measureText(c).width+36;roundRect(g,x,y-6,w,42,21);g.fillStyle=['rgba(73,209,125,.15)','rgba(180,140,255,.15)','rgba(169,180,214,.12)'][i];g.fill();g.strokeStyle=['#49d17d','#b48cff','#a9b4d6'][i];g.lineWidth=2;g.stroke();g.fillStyle=g.strokeStyle;g.fillText(c,x+18,y+23);x+=w+12;});y+=70;}
+  // schița
+  const boxY=y+6,boxH=e?360:500,boxW=936,boxX=72;g.save();roundRect(g,boxX,boxY,boxW,boxH,26);g.fillStyle='#061225';g.fill();g.strokeStyle='rgba(95,211,255,.6)';g.lineWidth=2;g.stroke();g.clip();
+  try{const svg=e?e.sketch(state[e.id]):SK.rocket('RECUL · 2 048 BLUEPRINT-URI','de la eolipila lui Heron la bulele warp');const im=await svgToImage(svg);const sc=Math.min(boxW/480,boxH/300);const w=480*sc,hh=300*sc;g.drawImage(im,boxX+(boxW-w)/2,boxY+(boxH-hh)/2,w,hh);}catch(err){g.fillStyle='#5fd3ff';g.font='28px Inter, system-ui';g.fillText('schema nu a putut fi randată',boxX+30,boxY+60);}
+  g.restore();y=boxY+boxH+34;
+  if(e){g.fillStyle='#e8ecf8';g.font='400 26px Inter, system-ui, sans-serif';wrapText(g,e.tag,72,y+8,936,34,2);y=S-200;
+    try{const r=e.compute(state[e.id]);const outs=r.out.slice(0,3);let x=72;g.font='700 26px Inter, system-ui, sans-serif';outs.forEach(o=>{const v=String(o.v).replace(/<[^>]+>/g,'')+(o.u?' '+o.u:'');const k=String(o.k).replace(/<[^>]+>/g,'');const w=Math.max(g.measureText(v).width,g.measureText(k).width*0.8)+36;if(x+w>1008)return;roundRect(g,x,y+6,w,86,16);g.fillStyle='rgba(22,33,63,.9)';g.fill();g.strokeStyle='rgba(60,80,130,1)';g.lineWidth=1.5;g.stroke();g.fillStyle='#5fd3ff';g.font='700 26px Inter, system-ui, sans-serif';g.fillText(v,x+18,y+42);g.fillStyle='#a9b4d6';g.font='400 19px Inter, system-ui, sans-serif';g.fillText(k.length>28?k.slice(0,27)+'…':k,x+18,y+74);x+=w+14;});}catch(err){}}
+  g.fillStyle='#5fd3ff';g.font='700 34px Inter, system-ui, sans-serif';g.fillText('recul.fediverse.ro'+(e?'/recul.html#'+e.id:''),72,S-52);
+  g.fillStyle='#a9b4d6';g.font='400 22px Inter, system-ui, sans-serif';g.textAlign='right';g.fillText('Apache-2.0 · Alexio',S-72,S-52);g.textAlign='left';
+  return new Promise(res=>cv.toBlob(res,'image/jpeg',0.9));}
+async function shareCard(mode){const e=current;const base='https://recul.fediverse.ro/recul.html';const url=e?base+'#'+e.id:'https://recul.fediverse.ro/';const text=e?`${e.name.split(' (')[0]} — blueprint #${String(ENGINES.indexOf(e)+1).padStart(4,'0')} din RECUL, atlasul celor 2 048 de motoare teoretice`:'RECUL · Atlas de blueprints pentru motoare teoretice: 2 048 de fișe interactive, un singur fișier, offline';
+  let blob=null;try{blob=await makeShareCard(e);}catch(err){}
+  const fname='RECUL-'+(e?e.id:'atlas')+'.jpg';
+  if(blob&&navigator.share&&navigator.canShare){const file=new File([blob],fname,{type:'image/jpeg'});if(navigator.canShare({files:[file]})){try{await navigator.share({files:[file],title:'RECUL',text:text+' '+url});return;}catch(err){if(err&&err.name==='AbortError')return;}}}
+  if(mode==='wa'){window.open(`https://wa.me/?text=${encodeURIComponent(text+' '+url)}`,'_blank','noopener');if(blob)dlFile(blob,fname);return;}
+  if(navigator.share){try{await navigator.share({title:'RECUL',text,url});return;}catch(err){if(err&&err.name==='AbortError')return;}}
+  if(blob)dlFile(blob,fname);try{navigator.clipboard&&navigator.clipboard.writeText(url);}catch(err){}}
+
 function safeHash(h){try{if(location.protocol!=='about:'&&location.href.indexOf('srcdoc')<0)location.hash=h;}catch(e){}}
 function clearHash(){try{if(location.protocol!=='about:'&&location.href.indexOf('srcdoc')<0)history.replaceState(null,'',' ');}catch(e){}}
 const TABS=['atlas','compare','journey','sandbox','scale','dims','tree','expand','race','visual','uo','glossary','about'];
@@ -6177,7 +6212,8 @@ try{const s=JSON.parse(localStorage.getItem('recul.ui')||'null');if(s){document.
 if(matchMedia('(prefers-reduced-motion: reduce)').matches&&!localStorage.getItem('recul.ui')){document.body.dataset.motion='off';$('#motion').checked=false;}
 $('#shareT').onclick=()=>$('#share').classList.toggle('open');
 document.querySelectorAll('#share .more').forEach(b=>b.onclick=()=>{const base=/^https?:/.test(location.protocol)?location.href.split('#')[0]:'https://recul.fediverse.ro/recul.html';const full=current?base+'#'+current.id:base;const u=encodeURIComponent(full),t=encodeURIComponent(current?`${current.name} — blueprint ${String(ENGINES.indexOf(current)+1).padStart(4,'0')} din RECUL, atlasul celor 2 048 de motoare teoretice`:'RECUL · Atlas de blueprints pentru motoare teoretice: 2 048 de fișe interactive, un singur fișier, offline');
-  const m={wa:`https://wa.me/?text=${t}%20${u}`,x:`https://twitter.com/intent/tweet?url=${u}&text=${t}`,fb:`https://www.facebook.com/sharer/sharer.php?u=${u}`,masto:`https://mastodonshare.com/?url=${u}&text=${t}`};
+  if(b.dataset.s==='wa'||b.dataset.s==='img'){shareCard(b.dataset.s);return;}
+  const m={x:`https://twitter.com/intent/tweet?url=${u}&text=${t}`,fb:`https://www.facebook.com/sharer/sharer.php?u=${u}`,masto:`https://mastodonshare.com/?url=${u}&text=${t}`};
   if(b.dataset.s==='copy'){navigator.clipboard&&navigator.clipboard.writeText(full);b.textContent='✓';setTimeout(()=>b.textContent='⧉',1200);}else window.open(m[b.dataset.s],'_blank','noopener');});
 window.addEventListener('scroll',()=>{$('#toTop').style.display=scrollY>400?'block':'none';});
 $('#toTop').onclick=()=>scrollTo({top:0,behavior:'smooth'});

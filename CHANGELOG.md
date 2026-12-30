@@ -2,6 +2,8 @@
 
 ## 8.0.2 — 30 decembrie 2026
 
+- Imagine de distribuit generată în aplicație (1080×1080, cu schița, statutul, perspectiva și primele rezultate ale fișei deschise, plus adresa `recul.fediverse.ro/recul.html#id`): butonul „⇪ Distribuie fișa” și butoanele WhatsApp/🖼 din bara laterală trimit imaginea prin meniul de partajare al telefonului (WhatsApp o primește ca imagine); pe desktop imaginea se descarcă și se deschide WhatsApp Web cu textul și linkul.
+
 - Domeniul oficial: **recul.fediverse.ro** (CNAME, legături, verificare de versiune).
 - Metadate Open Graph și Twitter Card pe aplicație și pe pagina de prezentare; imagini de previzualizare 1200×630 și 1080×1080 (sub 300 KB, pentru WhatsApp), plus imagini tematice (arbore, expansiune, comparație, blueprint) și una verticală pentru status.
 - Buton „Distribuie pe WhatsApp” în aplicație; textul distribuit include numele și numărul blueprint-ului deschis.
