@@ -433,7 +433,7 @@ select{max-width:min(100%,460px)}
 
 <script>
 'use strict';
-const VERSION='9.1.2';
+const VERSION='9.1.3';
 const C=299792458, G=6.6743e-11, HBAR=1.054571817e-34, KB=1.380649e-23, MSUN=1.9884e30, G0=9.80665, LY=9.4607e15, PC=3.0857e16, YEAR=3.15576e7, MP=1.67262e-27, AU=1.495978707e11, LSUN=3.828e26, TCMB=2.725;
 const PI=Math.PI;
 
@@ -5473,7 +5473,7 @@ function buildGalaxy(n=3200){const rng=(()=>{let s=1234567;return()=>{s=(s*16645
   /* grilă spațială (celule de 0,5 kpc) pentru căutarea vecinilor */const grid=new Map();sec.forEach(q=>{const k=Math.floor((q.x+20)/0.5)+'_'+Math.floor((q.y+20)/0.5);if(!grid.has(k))grid.set(k,[]);grid.get(k).push(q);});sec.grid=grid;return sec;}
 function nearFree(s,R){const out=[];const cx=Math.floor((s.x+20)/0.5),cy=Math.floor((s.y+20)/0.5);const n=Math.ceil(R/0.5);for(let i=-n;i<=n;i++)for(let j=-n;j<=n;j++){const arr=GSEC.grid.get((cx+i)+'_'+(cy+j));if(!arr)continue;for(const q of arr){if(q.col!==-1||q.pending)continue;const d=Math.hypot(q.x-s.x,q.y-s.y);if(d<R)out.push([d,q]);}}return out;}
 /* ținte intergalactice: din DEST (galaxii, roiuri, orizont) + ținte narative */
-function buildTargets(){const list=DEST.filter(d=>d[2]>3e21&&/galaxy|cluster|cs_gal|cs_gc|exo_xgal|exo_cosmo|uo/.test(d[5])&&!/dark|întunec|orizont|horizon|cmb|fond cosmic|suprafa/i.test(d[1])).map(d=>({id:d[0],name:d[1],chi:d[2],l:d[3],b:d[4],type:d[5],note:d[6]||'',launched:-1,arrive:Infinity,state:'idle'}));
+function buildTargets(){const list=DEST.filter(d=>!(typeof DEST_DUP!=='undefined'&&DEST_DUP.has(d[0]))&&d[2]>3e21&&/galaxy|cluster|cs_gal|cs_gc|exo_xgal|exo_cosmo|uo/.test(d[5])&&!/dark|întunec|orizont|horizon|cmb|fond cosmic|suprafa/i.test(d[1])).map(d=>({id:d[0],name:d[1],chi:d[2],l:d[3],b:d[4],type:d[5],note:d[6]||'',launched:-1,arrive:Infinity,state:'idle'}));
   const seen=new Set();return list.filter(t=>{const k=t.name.toLowerCase().replace(/\(.*?\)/g,'').replace(/dwarf|pitic[ăa]|galaxia|galaxy|roiul|cluster|norul|\bnor\b|the/g,'').replace(/[^a-z0-9]/g,'').slice(0,14);if(seen.has(k))return false;seen.add(k);return true;}).sort((a,b)=>a.chi-b.chi);}
 const EX={t:0,playing:false,speed:1e3,v:0.1,tau:1000,p:0.6,hop:0.35,dyson:false,ethics:true,forest:false,phase:1,view:'gal',sel:null,log:[],lastLog:-1e9,reached:0,lost:0,inflight:0,colonies:1,launchAt:0.3,engine:null};
 function exInit(){GSEC=buildGalaxy();EX.targets=buildTargets();EX.t=0;EX.log=[];EX.phase=1;EX.reached=0;EX.lost=0;EX.inflight=0;EX.colonies=1;EX.lastLog=-1e9;EX.launched=false;exLog('Anul 0 (2026): o singură stea colonizată — Soarele. Frontul pornește când prima navă pleacă.');}
@@ -5604,7 +5604,7 @@ function renderRace(){
   if(!$('#rtable')){
     el.innerHTML=`<div class="panel" style="padding:.8rem"><div class="row" style="justify-content:space-between"><h2 style="margin:0">Cursă — toate navele spre aceeași destinație, cu defecțiuni, reparații și colaborare la distanță</h2><span class="pill">model stocastic (Poisson) · reproductibil (aceeași sămânță)</span></div>
     <p class="src">Fiecare motor cu propulsie proprie pleacă simultan. Rata de defecțiuni crește cu nivelul tehnologic (complexitate), cu viteza (praf interstelar) și cu vârsta navei. O defecțiune e rezolvată fie la bord (agenți AI, AGI, piese și fabricație aditivă), fie cu inginerii de la sol — caz în care se adaugă latența luminii dus-întors și timpul de transmitere a soluției prin canalul ales. Unele defecțiuni sunt fatale. Schimbă nivelul AI, canalul și stocul de piese și compară clasamentele.</p>
-    <div class="row" style="margin:.5rem 0"><label class="pill">Destinație <select id="rdest">${DEST.filter(d=>d[2]>=LY||d[0]==='sgl'||d[0]==='oortin').map(d=>`<option value="${d[0]}" ${d[0]===RACE.dest?'selected':''}>${d[1]} · ${fmtL(d[2])}</option>`).join('')}</select></label>
+    <div class="row" style="margin:.5rem 0"><label class="pill">Destinație <select id="rdest">${DEST.filter(d=>(d[2]>=LY||d[0]==='sgl'||d[0]==='oortin')&&!(typeof DEST_DUP!=='undefined'&&DEST_DUP.has(d[0]))).map(d=>`<option value="${d[0]}" ${d[0]===RACE.dest?'selected':''}>${d[1]} · ${fmtL(d[2])}</option>`).join('')}</select></label>
       <label class="pill">AI de bord <select id="rai">${['fără AI','AI îngustă','agenți AI','AGI','ASI'].map((a,i)=>`<option value="${i}" ${i===RACE.aiLevel?'selected':''}>${a}</option>`).join('')}</select></label>
       <label class="pill">comunicație <select id="rcomm">${Object.entries(COMMS).map(([k,v])=>`<option value="${k}">${v[0]}</option>`).join('')}</select></label>
       <label class="pill">piese & fabricație <select id="rsp"><option value="0.25">minime</option><option value="1" selected>normale</option><option value="4">redundanță + imprimare 3D</option><option value="16">auto-replicare completă</option></select></label>
@@ -5889,7 +5889,7 @@ const CEL_DEST=[];
 const DEST_GROUPS={ss:'Sistemul Solar',exo:'Exoplanete (potențial locuibile și apropiate)',star:'Stele',cluster:'Roiuri',nebula:'Nebuloase',bh:'Găuri negre',pulsar:'Pulsari',arm:'Brațe galactice',globular:'Roiuri globulare',smbh:'Găuri negre supermasive',galaxy:'Alte galaxii',uo:'Universul Observabil — catalog 3D',horizon:'Cosmologic',cs_planet:'Celestia · planete',cs_dwarf:'Celestia · planete pitice și TNO',cs_moon:'Celestia · luni',cs_asteroid:'Celestia · asteroizi',cs_comet:'Celestia · comete',cs_interstellar:'Celestia · obiecte interstelare',cs_star:'Celestia · stele cu nume',cs_exo:'Celestia · sisteme exoplanetare',cs_pulsar:'Celestia · pulsari',cs_wd:'Celestia · pitice albe',cs_oc:'Celestia · roiuri deschise',cs_gc:'Celestia · roiuri globulare',cs_gal:'Celestia · galaxii',us:'Universe Sandbox · Scale of the Universe · Powers of Ten'};
 function jdestOptions(q){
   q=(q||'').trim().toLowerCase();
-  const keep=d=>!q||d[1].toLowerCase().includes(q)||(d[6]||'').toLowerCase().includes(q)||(DEST_GROUPS[d[5]]||'').toLowerCase().includes(q);
+  const keep=d=>!(typeof DEST_DUP!=='undefined'&&DEST_DUP.has(d[0]))&&(!q||d[1].toLowerCase().includes(q)||(d[6]||'').toLowerCase().includes(q)||(DEST_GROUPS[d[5]]||'').toLowerCase().includes(q));
   let html='';for(const t in DEST_GROUPS){const L=DEST.filter(d=>d[5]===t&&keep(d));if(!L.length)continue;html+=`<optgroup label="${DEST_GROUPS[t]} (${L.length})">`+L.map(d=>`<option value="${d[0]}">${d[1]} · ${fmtL(d[2])}</option>`).join('')+'</optgroup>';}
   return html||'<option value="">— niciun rezultat —</option>';
 }
@@ -6125,9 +6125,9 @@ function renderDetail(){
 function renderImpl(e){
   const im=IMPL[e.id]; if(!im) return '';
   if((!im.cost||im.cost==='—')&&(!im.munca||im.munca[0]==='—')&&(!im.materiale||im.materiale.length<=1)){const key=(im.nivel[0]||'').split(' ')[0];const T=TECH[key];return `<div class="panel impl" style="margin-top:1rem"><h4>Implementare</h4><p class="src">Nivel tehnologic: <b>${T?T[0]:im.nivel[0]}</b>${T?' — '+T[1]:''}${im.riscuri&&im.riscuri[0]&&im.riscuri[0]!=='—'?' · Risc principal: '+im.riscuri[0]:''}. Fișa nu are un program de implementare modelat în detaliu: costurile, materialele și forța de muncă sunt în notele și sursele de mai sus.</p></div>`;}
-  const lvl=k=>{const key=(k||'').split(' ')[0];const T=TECH[key];return T?`<div class="tile"><div class="k">${k===im.nivel[0]?'Nivel tehnologic minim':'Nivel recomandat'}</div><div class="v">${T[0]}</div><div class="n">${T[1]}</div></div>`:`<div class="tile"><div class="k">${k===im.nivel[0]?'Nivel minim':'Nivel recomandat'}</div><div class="v">${k}</div></div>`;};
+  const same=im.nivel[0]===im.nivel[1];const lvl=(k,i)=>{const key=(k||'').split(' ')[0];const T=TECH[key];const lab=same?'Nivel tehnologic minim = recomandat':(i===0?'Nivel tehnologic minim':'Nivel tehnologic recomandat');return T?`<div class="tile"><div class="k">${lab}</div><div class="v">${T[0]}</div><div class="n">${T[1]}</div></div>`:`<div class="tile"><div class="k">${lab}</div><div class="v">${k}</div></div>`;};
   return `<div class="panel impl" style="margin-top:1rem"><h4>Implementare modelată</h4>
-  <div class="tech">${lvl(im.nivel[0])}${lvl(im.nivel[1])}</div>
+  <div class="tech">${lvl(im.nivel[0],0)}${same?'':lvl(im.nivel[1],1)}</div>
   <h4>Faze de realizare</h4><ol>${im.faze.map(f=>`<li><b>${f[0]}</b> — ${f[1]}${f[2]?` <span class="pill">· ${f[2]}</span>`:''}</li>`).join('')}</ol>
   <h4>Materiale și componente</h4><table><tr><th>Element</th><th>Cantitate</th><th>Cost / disponibilitate</th></tr>${im.materiale.map(m=>`<tr><td>${m[0]}</td><td>${m[1]}</td><td>${m[2]}</td></tr>`).join('')}</table>
   <h4>Cost estimat</h4><p>${im.cost}</p>
@@ -6725,6 +6725,12 @@ function exoExplore(id){const p=XPL.find(q=>q[0]===id);if(!p)return;const C=celB
 (function exoDest(){const add=(p,note)=>{const s=exoStar(p);if(!s[3]||s[1]==null)return;const [l,b]=eq2gal(s[1],s[2]);const id='exo_'+p[0].replace(/[^a-z0-9]+/gi,'_').toLowerCase();if(DEST.some(d=>d[0]===id))return;DEST.push([id,p[0]+(p[12]?' (potențial locuibilă)':''),s[3]*PC_M,+l.toFixed(2),+b.toFixed(2),'exo',note]);};
   XPL.filter(p=>p[12]).forEach(p=>add(p,`exoplanetă ${exoSizeClass(p)} în zona locuibilă · ${exoStar(p)[7]||'?'} · T≈${p[7]||'?'} K · ESI ${p[13]??'?'}`));
   XPL.filter(p=>!p[12]&&exoDistLy(p)!=null).sort((a,b)=>exoDistLy(a)-exoDistLy(b)).slice(0,40).forEach(p=>add(p,`exoplanetă ${exoSizeClass(p)} apropiată · ${exoStar(p)[7]||'?'}`));})();
+
+/* --- dubluri în catalogul de destinații (aceeași țintă venită din mai multe cataloage): se păstrează prima apariție --- */
+var DEST_DUP=new Set();
+(function(){const norm=n=>n.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s*\(.*?\)\s*/g,' ').replace(/[^a-z0-9]+/g,' ').trim();const seen=new Map();DEST.forEach(d=>{const k=norm(d[1]);if(!k)return;if(seen.has(k))DEST_DUP.add(d[0]);else seen.set(k,d[0]);});})();
+/* --- surse duplicate în fișe --- */
+ENGINES.forEach(e=>{if(!e.sources)return;const seen=new Set();e.sources=e.sources.filter(s=>{const k=((s[1]||s[0]||'')+'').toLowerCase().replace(/\/$/,'');if(seen.has(k))return false;seen.add(k);return true;});});
 
 /* ===================== FEDIVERSE — conținut public de pe Mastodon/PeerTube, la cerere, fără cont ===================== */
 var FEDI={inst:(()=>{try{return localStorage.getItem('recul.fedi.inst')||'mastodon.social';}catch(e){return 'mastodon.social';}})(),feed:'recul',cache:{},loading:false,auto:(()=>{try{return localStorage.getItem('recul.fedi.auto')==='1';}catch(e){return false;}})()};

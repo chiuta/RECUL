@@ -1,5 +1,9 @@
 # Istoric
 
+## 9.1.3 — 31 decembrie 2026
+
+- Dubluri eliminate: în „Implementare modelată” apărea de două ori același card „Nivel tehnologic minim” la 2 024 de fișe la care nivelul minim coincide cu cel recomandat — acum un singur card, etichetat „minim = recomandat”, iar când diferă, al doilea e etichetat corect „recomandat”; 21 de fișe aveau aceeași sursă listată de două ori; 74 de destinații apăreau de două ori în Călătorie, Cursă și Univers (aceeași țintă din cataloage diferite: Luna, Jupiter, TRAPPIST-1, M42, Cygnus X-1, LMC…) — se păstrează o singură intrare.
+
 ## 9.1.2 — 31 decembrie 2026
 
 - Pe telefon, arborele tehnologic se derulează nativ, cu degetul (vertical și orizontal), în loc de tragere cu captură; derularea continuă pe pagină când ajungi la capăt. Pe desktop rămân tragerea și zoom-ul cu rotița.
